@@ -1,7 +1,7 @@
 # CacheWrapper
 
 ``` swift
-public protocol CacheWrapper
+public protocol CacheWrapper 
 ```
 
 ## Requirements
@@ -9,7 +9,7 @@ public protocol CacheWrapper
 ### cacheWrap
 
 ``` swift
-var cacheWrap: CacheWrap
+var cacheWrap: CacheWrap 
 ```
 
 ### cacheWrapWithTrace(writer:​traceContext:​)

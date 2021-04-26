@@ -1,7 +1,7 @@
 # StandardTransaction
 
 ``` swift
-public struct StandardTransaction: Transaction
+public struct StandardTransaction: Transaction 
 ```
 
 ## Inheritance
@@ -13,13 +13,13 @@ public struct StandardTransaction: Transaction
 ### `init(messages:fee:signatures:memo:)`
 
 ``` swift
-public init(messages: [Message], fee: StandardFee, signatures: [StandardSignature], memo: String)
+public init(messages: [Message], fee: StandardFee, signatures: [StandardSignature], memo: String) 
 ```
 
 ### `init(from:)`
 
 ``` swift
-public init(from decoder: Decoder) throws
+public init(from decoder: Decoder) throws 
 ```
 
 ## Properties
@@ -27,49 +27,49 @@ public init(from decoder: Decoder) throws
 ### `metaType`
 
 ``` swift
-let metaType: MetaType
+static public let metaType: MetaType 
 ```
 
 ### `maxGasWanted`
 
 ``` swift
-let maxGasWanted
+static public let maxGasWanted 
 ```
 
 ### `messages`
 
 ``` swift
-let messages: [Message]
+public let messages: [Message]
 ```
 
 ### `fee`
 
 ``` swift
-let fee: StandardFee
+public let fee: StandardFee
 ```
 
 ### `signatures`
 
 ``` swift
-let signatures: [StandardSignature]
+public let signatures: [StandardSignature]
 ```
 
 ### `memo`
 
 ``` swift
-let memo: String
+public let memo: String
 ```
 
 ### `gas`
 
 ``` swift
-var gas: UInt64
+public var gas: UInt64 
 ```
 
 ### `encoded`
 
 ``` swift
-var encoded: Data?
+public var encoded: Data? 
 ```
 
 ## Methods
@@ -77,11 +77,11 @@ var encoded: Data?
 ### `encode(to:)`
 
 ``` swift
-public func encode(to encoder: Encoder) throws
+public func encode(to encoder: Encoder) throws 
 ```
 
 ### `validateBasic()`
 
 ``` swift
-public func validateBasic() throws
+public func validateBasic() throws 
 ```

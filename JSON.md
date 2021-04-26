@@ -1,7 +1,7 @@
 # JSON
 
 ``` swift
-public enum JSON
+public enum JSON : Codable 
 ```
 
 ## Inheritance
@@ -13,13 +13,13 @@ public enum JSON
 ### `init?(_:)`
 
 ``` swift
-public init?(_ value: Any?)
+public init?(_ value: Any?) 
 ```
 
 ### `init(from:)`
 
 ``` swift
-public init(from decoder: Decoder) throws
+public init(from decoder: Decoder) throws 
 ```
 
 ## Enumeration Cases
@@ -33,37 +33,37 @@ case null
 ### `boolean`
 
 ``` swift
-case boolean(: Bool)
+case boolean(Bool)
 ```
 
 ### `integer`
 
 ``` swift
-case integer(: Int)
+case integer(Int)
 ```
 
 ### `double`
 
 ``` swift
-case double(: Double)
+case double(Double)
 ```
 
 ### `string`
 
 ``` swift
-case string(: String)
+case string(String)
 ```
 
 ### `array`
 
 ``` swift
-case array(: [JSON])
+case array([JSON])
 ```
 
 ### `object`
 
 ``` swift
-case object(: [String: JSON])
+case object([String: JSON])
 ```
 
 ## Properties
@@ -71,13 +71,13 @@ case object(: [String: JSON])
 ### `value`
 
 ``` swift
-var value: Any?
+public var value: Any? 
 ```
 
 ### `description`
 
 ``` swift
-var description: String
+public var description: String 
 ```
 
 ## Methods
@@ -85,5 +85,5 @@ var description: String
 ### `encode(to:)`
 
 ``` swift
-public func encode(to encoder: Encoder) throws
+public func encode(to encoder: Encoder) throws 
 ```

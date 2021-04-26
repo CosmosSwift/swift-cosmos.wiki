@@ -1,7 +1,7 @@
 # BlockCommand
 
 ``` swift
-public struct BlockCommand: ParsableCommand
+public struct BlockCommand: ParsableCommand 
 ```
 
 ## Inheritance
@@ -13,7 +13,7 @@ public struct BlockCommand: ParsableCommand
 ### `init()`
 
 ``` swift
-public init()
+public init() 
 ```
 
 ## Properties
@@ -21,13 +21,14 @@ public init()
 ### `configuration`
 
 ``` swift
-let configuration
+public static let configuration 
 ```
 
 ### `node`
 
 ``` swift
-var node: Flags.NodeURL = .init()!
+@Option(name: .shortAndLong, help: "<host>:<port> Node to connect to")
+    public var node: Flags.NodeURL = .init()!
 ```
 
 ## Methods
@@ -35,5 +36,5 @@ var node: Flags.NodeURL = .init()!
 ### `run()`
 
 ``` swift
-public mutating func run() throws
+public mutating func run() throws 
 ```

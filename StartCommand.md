@@ -1,7 +1,7 @@
 # StartCommand
 
 ``` swift
-public struct StartCommand: ParsableCommand
+public struct StartCommand: ParsableCommand 
 ```
 
 ## Inheritance
@@ -13,7 +13,7 @@ public struct StartCommand: ParsableCommand
 ### `init()`
 
 ``` swift
-public init()
+public init() 
 ```
 
 ## Properties
@@ -21,7 +21,7 @@ public init()
 ### `configuration`
 
 ``` swift
-var configuration
+public static var configuration 
 ```
 
 ## Methods
@@ -29,5 +29,5 @@ var configuration
 ### `run()`
 
 ``` swift
-public func run() throws
+public func run() throws 
 ```

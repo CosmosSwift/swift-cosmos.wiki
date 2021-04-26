@@ -1,7 +1,7 @@
 # Error
 
 ``` swift
-public enum Error
+public enum Error: Swift.Error 
 ```
 
 ## Inheritance

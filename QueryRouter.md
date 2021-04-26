@@ -1,7 +1,7 @@
 # QueryRouter
 
 ``` swift
-public protocol QueryRouter: class
+public protocol QueryRouter: class 
 ```
 
 ## Inheritance

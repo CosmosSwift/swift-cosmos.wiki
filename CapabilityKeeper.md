@@ -1,5 +1,5 @@
 # CapabilityKeeper
 
 ``` swift
-public struct CapabilityKeeper
+public struct CapabilityKeeper 
 ```

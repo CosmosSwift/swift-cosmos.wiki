@@ -1,7 +1,7 @@
 # Flags.NodeURL
 
 ``` swift
-public struct NodeURL: ExpressibleByArgument, CustomStringConvertible
+public struct NodeURL: ExpressibleByArgument, CustomStringConvertible 
 ```
 
 ## Inheritance
@@ -13,7 +13,7 @@ public struct NodeURL: ExpressibleByArgument, CustomStringConvertible
 ### `init?(argument:)`
 
 ``` swift
-public init?(argument: String = "http://localhost:26557")
+public init?(argument: String = "http://localhost:26557") 
 ```
 
 ## Properties
@@ -21,23 +21,23 @@ public init?(argument: String = "http://localhost:26557")
 ### `scheme`
 
 ``` swift
-let scheme: URLScheme
+public let scheme: URLScheme
 ```
 
 ### `host`
 
 ``` swift
-let host: String
+public let host: String
 ```
 
 ### `port`
 
 ``` swift
-let port: Int
+public let port: Int
 ```
 
 ### `description`
 
 ``` swift
-var description: String
+public var description: String 
 ```

@@ -1,7 +1,7 @@
 # ScopedCapabilityKeeper
 
 ``` swift
-public struct ScopedCapabilityKeeper
+public struct ScopedCapabilityKeeper 
 ```
 
 ## Methods
@@ -19,13 +19,13 @@ public struct ScopedCapabilityKeeper
 / with the module name and no two ScopedKeeper can have the same module name.
 
 ``` swift
-public func authenticate(capability: Capability, name: String, request: Request) -> Bool
+public func authenticate(capability: Capability, name: String, request: Request) -> Bool 
 ```
 
 ### `claim(capability:name:request:)`
 
 ``` swift
-public func claim(capability: Capability, name: String, request: Request) throws
+public func claim(capability: Capability, name: String, request: Request) throws 
 ```
 
 ### `capability(name:request:)`
@@ -35,5 +35,5 @@ public func claim(capability: Capability, name: String, request: Request) throws
 / owners exist, the capability will be globally removed.
 
 ``` swift
-public func capability(name: String, request: Request) -> Capability?
+public func capability(name: String, request: Request) -> Capability? 
 ```

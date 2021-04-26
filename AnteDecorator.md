@@ -1,7 +1,7 @@
 # AnteDecorator
 
 ``` swift
-public protocol AnteDecorator
+public protocol AnteDecorator 
 ```
 
 ## Requirements
@@ -9,5 +9,10 @@ public protocol AnteDecorator
 ### anteHandle(request:​transaction:​simulate:​next:​)
 
 ``` swift
-func anteHandle(request: Request, transaction: Transaction, simulate: Bool, next: AnteHandler?) throws -> Request
+func anteHandle(
+        request: Request,
+        transaction: Transaction,
+        simulate: Bool,
+        next: AnteHandler?
+    ) throws -> Request
 ```

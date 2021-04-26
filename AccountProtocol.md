@@ -1,7 +1,7 @@
 # AccountProtocol
 
 ``` swift
-public protocol AccountProtocol: ProtocolCodable, CustomStringConvertible
+public protocol AccountProtocol: ProtocolCodable, CustomStringConvertible 
 ```
 
 ## Inheritance
@@ -13,7 +13,7 @@ public protocol AccountProtocol: ProtocolCodable, CustomStringConvertible
 ### address
 
 ``` swift
-var address: AccountAddress
+var address: AccountAddress 
 ```
 
 ### set(address:​)
@@ -25,7 +25,7 @@ mutating func set(address: AccountAddress) throws
 ### publicKey
 
 ``` swift
-var publicKey: PublicKeyProtocol?
+var publicKey: PublicKeyProtocol? 
 ```
 
 ### set(publicKey:​)
@@ -37,7 +37,7 @@ mutating func set(publicKey: PublicKeyProtocol) throws
 ### accountNumber
 
 ``` swift
-var accountNumber: UInt64
+var accountNumber: UInt64 
 ```
 
 ### set(accountNumber:​)
@@ -49,7 +49,7 @@ mutating func set(accountNumber: UInt64) throws
 ### sequence
 
 ``` swift
-var sequence: UInt64
+var sequence: UInt64 
 ```
 
 ### set(sequence:​)
@@ -61,7 +61,7 @@ mutating func set(sequence: UInt64) throws
 ### coins
 
 ``` swift
-var coins: Coins
+var coins: Coins 
 ```
 
 ### set(coins:​)

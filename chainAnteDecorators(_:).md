@@ -1,5 +1,5 @@
 # chainAnteDecorators(\_:)
 
 ``` swift
-public func chainAnteDecorators(_ chain: [AnteDecorator]) -> AnteHandler?
+public func chainAnteDecorators(_ chain: [AnteDecorator]) -> AnteHandler? 
 ```

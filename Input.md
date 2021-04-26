@@ -1,7 +1,7 @@
 # Input
 
 ``` swift
-public struct Input: Codable
+public struct Input: Codable 
 ```
 
 ## Inheritance

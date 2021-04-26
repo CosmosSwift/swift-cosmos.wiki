@@ -1,7 +1,7 @@
 # Bcrypt
 
 ``` swift
-public enum Bcrypt
+public enum Bcrypt 
 ```
 
 ## Methods
@@ -9,13 +9,13 @@ public enum Bcrypt
 ### `hash(_:cost:)`
 
 ``` swift
-public static func hash(_ plaintext: String, cost: Int = 12) throws -> String
+public static func hash(_ plaintext: String, cost: Int = 12) throws -> String 
 ```
 
 ### `hash(_:salt:)`
 
 ``` swift
-public static func hash(_ plaintext: String, salt: String) throws -> String
+public static func hash(_ plaintext: String, salt: String) throws -> String 
 ```
 
 ### `verify(_:against:)`
@@ -24,7 +24,7 @@ Verifies an existing BCrypt hash matches the supplied plaintext value. Verificat
 the existing digest and using that information to hash the plaintext data. If hash digests match, this method returns `true`.
 
 ``` swift
-public static func verify(_ plaintext: String, against hash: String) throws -> Bool
+public static func verify(_ plaintext: String, against hash: String) throws -> Bool 
 ```
 
 ``` 
@@ -51,7 +51,11 @@ try BCrypt.verify("foo", created: hash) // false
 Generates string (29 chars total) containing the algorithm information + the cost + base-64 encoded 22 character salt
 
 ``` swift
-public static func generateSalt(cost: Int, algorithm: Algorithm = ._2b, seed: [UInt8]? = nil) -> String
+public static func generateSalt(
+        cost: Int,
+        algorithm: Algorithm = ._2b,
+        seed: [UInt8]? = nil
+    ) -> String 
 ```
 
 ``` 

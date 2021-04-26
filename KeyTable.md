@@ -1,7 +1,7 @@
 # KeyTable
 
 ``` swift
-public struct KeyTable
+public struct KeyTable 
 ```
 
 ## Initializers
@@ -9,19 +9,19 @@ public struct KeyTable
 ### `init(pairs:)`
 
 ``` swift
-public init(pairs: ParameterSetPairs)
+public init(pairs: ParameterSetPairs) 
 ```
 
 ### `init(pairs:)`
 
 ``` swift
-public init(pairs: ParameterSetPair)
+public init(pairs: ParameterSetPair...) 
 ```
 
 ### `init(parameterSet:)`
 
 ``` swift
-public init(parameterSet: ParameterSet)
+public init(parameterSet: ParameterSet) 
 ```
 
 ## Properties
@@ -29,5 +29,5 @@ public init(parameterSet: ParameterSet)
 ### `paramKeyTable`
 
 ``` swift
-var paramKeyTable: KeyTable
+public static var paramKeyTable: KeyTable 
 ```

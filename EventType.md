@@ -1,7 +1,7 @@
 # EventType
 
 ``` swift
-public enum EventType
+public enum EventType 
 ```
 
 ## Properties
@@ -9,5 +9,5 @@ public enum EventType
 ### `message`
 
 ``` swift
-let message = "message"
+public static let message = "message"
 ```

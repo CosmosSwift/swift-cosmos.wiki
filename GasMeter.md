@@ -1,7 +1,7 @@
 # GasMeter
 
 ``` swift
-public protocol GasMeter
+public protocol GasMeter 
 ```
 
 ## Requirements
@@ -9,19 +9,19 @@ public protocol GasMeter
 ### gasConsumed
 
 ``` swift
-var gasConsumed: Gas
+var gasConsumed: Gas 
 ```
 
 ### gasConsumedToLimit
 
 ``` swift
-var gasConsumedToLimit: Gas
+var gasConsumedToLimit: Gas 
 ```
 
 ### limit
 
 ``` swift
-var limit: Gas
+var limit: Gas 
 ```
 
 ### consumeGas(amount:​descriptor:​)
@@ -33,11 +33,11 @@ mutating func consumeGas(amount: Gas, descriptor: String) throws
 ### isPastLimit
 
 ``` swift
-var isPastLimit: Bool
+var isPastLimit: Bool 
 ```
 
 ### isOutOfGas
 
 ``` swift
-var isOutOfGas: Bool
+var isOutOfGas: Bool 
 ```

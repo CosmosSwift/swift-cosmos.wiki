@@ -1,7 +1,7 @@
 # CommitMultiStore
 
 ``` swift
-public protocol CommitMultiStore: Commiter, MultiStore
+public protocol CommitMultiStore: Commiter, MultiStore 
 ```
 
 ## Inheritance

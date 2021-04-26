@@ -1,12 +1,26 @@
 # KeyValueStore
 
 ``` swift
-public protocol KeyValueStore: Store
+public protocol KeyValueStore: Store 
 ```
 
 ## Inheritance
 
 [`Store`](./Store)
+
+## Default Implementations
+
+### `prefixIterator(prefix:)`
+
+``` swift
+public func prefixIterator(prefix: Data) -> Iterator 
+```
+
+### `reversePrefixIterator(prefix:)`
+
+``` swift
+public func reversePrefixIterator(prefix: Data) -> Iterator 
+```
 
 ## Requirements
 

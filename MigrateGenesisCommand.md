@@ -1,7 +1,7 @@
 # MigrateGenesisCommand
 
 ``` swift
-public struct MigrateGenesisCommand: ParsableCommand
+public struct MigrateGenesisCommand: ParsableCommand 
 ```
 
 ## Inheritance
@@ -13,7 +13,7 @@ public struct MigrateGenesisCommand: ParsableCommand
 ### `init()`
 
 ``` swift
-public init()
+public init() 
 ```
 
 ## Properties
@@ -21,5 +21,5 @@ public init()
 ### `configuration`
 
 ``` swift
-var configuration
+public static var configuration 
 ```

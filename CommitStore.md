@@ -1,7 +1,7 @@
 # CommitStore
 
 ``` swift
-public protocol CommitStore: Commiter, Store
+public protocol CommitStore: Commiter, Store 
 ```
 
 ## Inheritance

@@ -1,7 +1,7 @@
 # SupplyKeys
 
 ``` swift
-public enum SupplyKeys
+public enum SupplyKeys 
 ```
 
 ## Properties
@@ -9,23 +9,23 @@ public enum SupplyKeys
 ### `moduleName`
 
 ``` swift
-let moduleName = "supply"
+public static let moduleName = "supply"
 ```
 
 ### `storeKey`
 
 ``` swift
-let storeKey = moduleName
+public static let storeKey = moduleName
 ```
 
 ### `routerKey`
 
 ``` swift
-let routerKey = moduleName
+public static let routerKey = moduleName
 ```
 
 ### `querierRoute`
 
 ``` swift
-let querierRoute = moduleName
+public static let querierRoute = moduleName
 ```

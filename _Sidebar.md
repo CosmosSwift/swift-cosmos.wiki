@@ -270,3 +270,27 @@
   - [tokensToConsensusPower(tokens:)](./tokensToConsensusPower\(tokens:\))
 
 </details>
+
+<details>
+<summary>Extensions</summary>
+
+  - [Array](./Array)
+  - [BasicManager](./BasicManager)
+  - [Coins](./Coins)
+  - [Collection](./Collection)
+  - [Cosmos\_Base\_V1beta1\_Coin](./Cosmos_Base_V1beta1_Coin)
+  - [Data](./Data)
+  - [Decimal](./Decimal)
+  - [Event](./Event)
+  - [FixedWidthInteger](./FixedWidthInteger)
+  - [Int](./Int)
+  - [KeyValueStoreKeys](./KeyValueStoreKeys)
+  - [Logger.Level](./Logger.Level)
+  - [MultiStakingHooks](./MultiStakingHooks)
+  - [MutableTree](./MutableTree)
+  - [RESTClient](./RESTClient)
+  - [String](./String)
+  - [TransientStoreKeys](./TransientStoreKeys)
+  - [UInt](./UInt)
+
+</details>

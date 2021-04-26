@@ -1,7 +1,7 @@
 # BankKeys
 
 ``` swift
-public enum BankKeys
+public enum BankKeys 
 ```
 
 ## Properties
@@ -9,17 +9,17 @@ public enum BankKeys
 ### `defaultParamspace`
 
 ``` swift
-let defaultParamspace = moduleName
+public static let defaultParamspace = moduleName
 ```
 
 ### `defaultSendEnabled`
 
 ``` swift
-var defaultSendEnabled = true
+public static var defaultSendEnabled = true
 ```
 
 ### `moduleName`
 
 ``` swift
-let moduleName = "bank"
+public static let moduleName = "bank"
 ```

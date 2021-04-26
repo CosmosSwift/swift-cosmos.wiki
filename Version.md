@@ -1,7 +1,7 @@
 # Version
 
 ``` swift
-public enum Version
+public enum Version 
 ```
 
 ## Properties
@@ -9,29 +9,29 @@ public enum Version
 ### `name`
 
 ``` swift
-var name = ""
+public static var name = ""
 ```
 
 ### `appName`
 
 ``` swift
-var appName = "<appd>"
+public static var appName = "<appd>"
 ```
 
 ### `version`
 
 ``` swift
-var version = ""
+public static var version = ""
 ```
 
 ### `commit`
 
 ``` swift
-var commit = ""
+public static var commit = ""
 ```
 
 ### `buildTags`
 
 ``` swift
-var buildTags = ""
+public static var buildTags = ""
 ```

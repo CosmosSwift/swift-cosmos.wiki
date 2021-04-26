@@ -1,7 +1,7 @@
 # Flags.TransactionFlags.GasLimitPerTransaction
 
 ``` swift
-public enum GasLimitPerTransaction
+public enum GasLimitPerTransaction: CustomStringConvertible, ExpressibleByArgument 
 ```
 
 ## Inheritance
@@ -13,7 +13,7 @@ public enum GasLimitPerTransaction
 ### `init?(argument:)`
 
 ``` swift
-public init?(argument: String)
+public init?(argument: String) 
 ```
 
 ## Enumeration Cases
@@ -35,5 +35,5 @@ case limit(perTransaction: UInt64 = 20000)
 ### `description`
 
 ``` swift
-var description: String
+public var description: String 
 ```

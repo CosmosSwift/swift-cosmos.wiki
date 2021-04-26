@@ -1,7 +1,7 @@
 # ParamsKeeper
 
 ``` swift
-public final class ParamsKeeper
+public final class ParamsKeeper 
 ```
 
 ## Initializers
@@ -9,7 +9,11 @@ public final class ParamsKeeper
 ### `init(codec:key:transientKey:)`
 
 ``` swift
-public init(codec: Codec, key: StoreKey, transientKey: StoreKey)
+public init(
+        codec: Codec,
+        key: StoreKey,
+        transientKey: StoreKey
+    ) 
 ```
 
 ## Methods
@@ -17,5 +21,5 @@ public init(codec: Codec, key: StoreKey, transientKey: StoreKey)
 ### `subspace(_:)`
 
 ``` swift
-public func subspace(_ subspace: String) -> Subspace
+public func subspace(_ subspace: String) -> Subspace 
 ```

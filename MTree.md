@@ -1,7 +1,7 @@
 # MTree
 
 ``` swift
-public protocol MTree
+public protocol MTree 
 ```
 
 ## Requirements
@@ -21,13 +21,15 @@ func get(key: Data) -> (index: Int64, value: Data?)
 ### set(key:​value:​)
 
 ``` swift
-@discardableResult func set(key: Data, value: Data) throws -> Bool
+@discardableResult
+    func set(key: Data, value: Data) throws -> Bool
 ```
 
 ### remove(key:​)
 
 ``` swift
-@discardableResult func remove(key: Data) -> (Data?, Bool)
+@discardableResult
+    func remove(key: Data) -> (Data?, Bool)
 ```
 
 ### deleteVersion(version:​)
@@ -45,13 +47,13 @@ func deleteVersions(versions: [Int64]) throws
 ### version
 
 ``` swift
-var version: Int64
+var version: Int64 
 ```
 
 ### hash
 
 ``` swift
-var hash: Data
+var hash: Data 
 ```
 
 ### versionExists(version:​)

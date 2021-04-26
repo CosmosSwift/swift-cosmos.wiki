@@ -1,7 +1,7 @@
 # Language
 
 ``` swift
-public enum Language
+public enum Language: Int 
 ```
 
 ## Inheritance
@@ -13,5 +13,5 @@ public enum Language
 ### `english`
 
 ``` swift
-case english
+case english = 1
 ```

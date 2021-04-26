@@ -1,7 +1,7 @@
 # GenesisValidator
 
 ``` swift
-public struct GenesisValidator: Codable
+public struct GenesisValidator: Codable 
 ```
 
 ## Inheritance
@@ -13,13 +13,13 @@ public struct GenesisValidator: Codable
 ### `init(address:publicKey:power:name:)`
 
 ``` swift
-public init(address: Address, publicKey: PublicKey, power: Int64, name: String)
+public init(address: Address, publicKey: PublicKey, power: Int64, name: String) 
 ```
 
 ### `init(from:)`
 
 ``` swift
-public init(from decoder: Decoder) throws
+public init(from decoder: Decoder) throws 
 ```
 
 ## Methods
@@ -27,5 +27,5 @@ public init(from decoder: Decoder) throws
 ### `encode(to:)`
 
 ``` swift
-public func encode(to encoder: Encoder) throws
+public func encode(to encoder: Encoder) throws 
 ```

@@ -1,7 +1,7 @@
 # AppModuleBasic
 
 ``` swift
-public protocol AppModuleBasic
+public protocol AppModuleBasic 
 ```
 
 ## Requirements
@@ -9,7 +9,7 @@ public protocol AppModuleBasic
 ### name
 
 ``` swift
-var name: String
+var name: String 
 ```
 
 ### register(codec:​)

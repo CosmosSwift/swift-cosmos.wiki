@@ -1,7 +1,7 @@
 # ClientOptions.OutputFormat
 
 ``` swift
-public enum OutputFormat
+public enum OutputFormat: String, ExpressibleByArgument 
 ```
 
 ## Inheritance

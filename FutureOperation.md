@@ -1,5 +1,5 @@
 # FutureOperation
 
 ``` swift
-public struct FutureOperation
+public struct FutureOperation 
 ```

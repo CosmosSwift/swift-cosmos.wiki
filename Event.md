@@ -1,5 +1,9 @@
-# Event
+# Extensions on Event
+
+## Initializers
+
+### `init(type:attributes:)`
 
 ``` swift
-public typealias Event = ABCIMessages.Event
+public init(type: String, attributes: [Attribute]) 
 ```

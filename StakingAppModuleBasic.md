@@ -1,7 +1,7 @@
 # StakingAppModuleBasic
 
 ``` swift
-public class StakingAppModuleBasic: AppModuleBasic
+public class StakingAppModuleBasic: AppModuleBasic 
 ```
 
 ## Inheritance
@@ -13,7 +13,7 @@ public class StakingAppModuleBasic: AppModuleBasic
 ### `init()`
 
 ``` swift
-public init()
+public init() 
 ```
 
 ## Properties
@@ -21,7 +21,7 @@ public init()
 ### `name`
 
 ``` swift
-let name: String = StakingKeys.moduleName
+public let name: String = StakingKeys.moduleName
 ```
 
 ## Methods
@@ -29,17 +29,17 @@ let name: String = StakingKeys.moduleName
 ### `register(codec:)`
 
 ``` swift
-public func register(codec: Codec)
+public func register(codec: Codec) 
 ```
 
 ### `defaultGenesis()`
 
 ``` swift
-public func defaultGenesis() -> JSON?
+public func defaultGenesis() -> JSON? 
 ```
 
 ### `validateGenesis(json:)`
 
 ``` swift
-public func validateGenesis(json: JSON) throws
+public func validateGenesis(json: JSON) throws 
 ```

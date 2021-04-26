@@ -1,7 +1,7 @@
 # SupplyPermissions
 
 ``` swift
-public enum SupplyPermissions
+public enum SupplyPermissions 
 ```
 
 ## Properties
@@ -9,17 +9,17 @@ public enum SupplyPermissions
 ### `minter`
 
 ``` swift
-let minter = "minter"
+public static let minter  = "minter"
 ```
 
 ### `burner`
 
 ``` swift
-let burner = "burner"
+public static let burner  = "burner"
 ```
 
 ### `staking`
 
 ``` swift
-let staking = "staking"
+public static let staking = "staking"
 ```

@@ -1,7 +1,7 @@
 # Message
 
 ``` swift
-public protocol Message: ProtocolCodable
+public protocol Message: ProtocolCodable 
 ```
 
 ## Inheritance
@@ -13,13 +13,13 @@ public protocol Message: ProtocolCodable
 ### route
 
 ``` swift
-var route: String
+var route: String 
 ```
 
 ### type
 
 ``` swift
-var type: String
+var type: String 
 ```
 
 ### validateBasic()
@@ -31,11 +31,11 @@ func validateBasic() throws
 ### toSign
 
 ``` swift
-var toSign: Data
+var toSign: Data 
 ```
 
 ### signers
 
 ``` swift
-var signers: [AccountAddress]
+var signers: [AccountAddress] 
 ```

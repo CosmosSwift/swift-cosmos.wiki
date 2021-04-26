@@ -1,7 +1,7 @@
 # Tree
 
 ``` swift
-public protocol Tree
+public protocol Tree 
 ```
 
 ## Requirements
@@ -21,11 +21,11 @@ func get(_ key: Data) -> (index: Int64, value: Data?)
 ### version
 
 ``` swift
-var version: Int64
+var version: Int64 
 ```
 
 ### hash
 
 ``` swift
-var hash: Data
+var hash: Data 
 ```

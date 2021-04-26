@@ -1,7 +1,7 @@
 # BankAppModuleBasic
 
 ``` swift
-public class BankAppModuleBasic: AppModuleBasic
+public class BankAppModuleBasic: AppModuleBasic 
 ```
 
 ## Inheritance
@@ -13,7 +13,7 @@ public class BankAppModuleBasic: AppModuleBasic
 ### `init()`
 
 ``` swift
-public init()
+public init() 
 ```
 
 ## Properties
@@ -21,7 +21,7 @@ public init()
 ### `name`
 
 ``` swift
-let name: String = BankKeys.moduleName
+public let name: String = BankKeys.moduleName
 ```
 
 ## Methods
@@ -29,17 +29,17 @@ let name: String = BankKeys.moduleName
 ### `register(codec:)`
 
 ``` swift
-public func register(codec: Codec)
+public func register(codec: Codec) 
 ```
 
 ### `defaultGenesis()`
 
 ``` swift
-public func defaultGenesis() -> JSON?
+public func defaultGenesis() -> JSON? 
 ```
 
 ### `validateGenesis(json:)`
 
 ``` swift
-public func validateGenesis(json: JSON) throws
+public func validateGenesis(json: JSON) throws 
 ```

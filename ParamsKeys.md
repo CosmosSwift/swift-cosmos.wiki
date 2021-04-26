@@ -1,7 +1,7 @@
 # ParamsKeys
 
 ``` swift
-public enum ParamsKeys
+public enum ParamsKeys 
 ```
 
 ## Properties
@@ -9,29 +9,29 @@ public enum ParamsKeys
 ### `storeKey`
 
 ``` swift
-let storeKey = "params"
+public static let storeKey = "params"
 ```
 
 ### `transientStoreKey`
 
 ``` swift
-let transientStoreKey = "transient_" + storeKey
+public static let transientStoreKey = "transient_" + storeKey
 ```
 
 ### `moduleName`
 
 ``` swift
-let moduleName = "params"
+public static let moduleName = "params"
 ```
 
 ### `routerKey`
 
 ``` swift
-let routerKey = "params"
+public static let routerKey = "params"
 ```
 
 ### `proposalTypeChange`
 
 ``` swift
-let proposalTypeChange = "ParameterChange"
+public static let proposalTypeChange = "ParameterChange"
 ```

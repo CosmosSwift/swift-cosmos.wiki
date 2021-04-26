@@ -1,7 +1,7 @@
 # OutputStream
 
 ``` swift
-public enum OutputStream
+public enum OutputStream 
 ```
 
 ## Properties
@@ -9,5 +9,5 @@ public enum OutputStream
 ### `standardError`
 
 ``` swift
-var standardError
+public static var standardError 
 ```

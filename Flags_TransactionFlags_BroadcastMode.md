@@ -1,7 +1,7 @@
 # Flags.TransactionFlags.BroadcastMode
 
 ``` swift
-public enum BroadcastMode
+public enum BroadcastMode: String, ExpressibleByArgument 
 ```
 
 ## Inheritance

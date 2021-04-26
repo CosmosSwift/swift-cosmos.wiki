@@ -1,7 +1,7 @@
 # ParameterSet
 
 ``` swift
-public protocol ParameterSet
+public protocol ParameterSet 
 ```
 
 ## Requirements
@@ -9,5 +9,5 @@ public protocol ParameterSet
 ### parameterSetPairs
 
 ``` swift
-var parameterSetPairs: ParameterSetPairs
+var parameterSetPairs: ParameterSetPairs 
 ```

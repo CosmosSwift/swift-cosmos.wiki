@@ -1,7 +1,7 @@
 # SetDeleter
 
 ``` swift
-public protocol SetDeleter
+public protocol SetDeleter 
 ```
 
 ## Requirements

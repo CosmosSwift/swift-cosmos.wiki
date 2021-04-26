@@ -1,7 +1,7 @@
 # Router
 
 ``` swift
-public protocol Router: class
+public protocol Router: class 
 ```
 
 ## Inheritance

@@ -1,7 +1,7 @@
 # CommitID
 
 ``` swift
-public struct CommitID: Codable
+public struct CommitID: Codable 
 ```
 
 ## Inheritance
@@ -13,5 +13,5 @@ public struct CommitID: Codable
 ### `description`
 
 ``` swift
-var description: String
+public var description: String 
 ```

@@ -1,7 +1,7 @@
 # Coin
 
 ``` swift
-public struct Coin: Codable
+public struct Coin: Codable 
 ```
 
 ## Inheritance
@@ -13,31 +13,31 @@ public struct Coin: Codable
 ### `init?(argument:)`
 
 ``` swift
-public init?(argument: String)
+public init?(argument: String) 
 ```
 
 ### `init(denomination:amount:)`
 
 ``` swift
-public init(denomination: String, amount: UInt)
+public init(denomination: String, amount: UInt) 
 ```
 
 ### `init(_:)`
 
 ``` swift
-init(_ coin: Cosmos_Base_V1beta1_Coin)
+init(_ coin: Cosmos_Base_V1beta1_Coin) 
 ```
 
 ### `init?(string:)`
 
 ``` swift
-public init?(string: String)
+public init?(string: String) 
 ```
 
 ### `init(from:)`
 
 ``` swift
-public init(from decoder: Decoder) throws
+public init(from decoder: Decoder) throws 
 ```
 
 ## Properties
@@ -45,25 +45,26 @@ public init(from decoder: Decoder) throws
 ### `denomination`
 
 ``` swift
-let denomination: String
+public let denomination: String
 ```
 
 ### `amount`
 
 ``` swift
-var amount: UInt
+@StringBackedInt
+    public var amount: UInt
 ```
 
 ### `isValid`
 
 ``` swift
-var isValid: Bool
+public var isValid: Bool 
 ```
 
 ### `description`
 
 ``` swift
-var description: String
+public var description: String 
 ```
 
 ## Methods
@@ -71,23 +72,25 @@ var description: String
 ### `encode(to:)`
 
 ``` swift
-public func encode(to encoder: Encoder) throws
+public func encode(to encoder: Encoder) throws 
 ```
 
-### `-(lhs:rhs:)`
+## Operators
+
+### `-`
 
 ``` swift
-public static func -(lhs: Coin, rhs: Coin) -> Coin
+public static func - (lhs: Coin, rhs: Coin) -> Coin 
 ```
 
-### `+(lhs:rhs:)`
+### `+`
 
 ``` swift
-public static func +(lhs: Coin, rhs: Coin) -> Coin
+public static func + (lhs: Coin, rhs: Coin) -> Coin 
 ```
 
-### `<(lhs:rhs:)`
+### `<`
 
 ``` swift
-public static func <(lhs: Coin, rhs: Coin) -> Bool
+public static func < (lhs: Coin, rhs: Coin) -> Bool 
 ```

@@ -1,7 +1,7 @@
 # ClientOptions
 
 ``` swift
-public struct ClientOptions: ParsableArguments
+public struct ClientOptions: ParsableArguments 
 ```
 
 ## Inheritance
@@ -13,7 +13,7 @@ public struct ClientOptions: ParsableArguments
 ### `init()`
 
 ``` swift
-public init()
+public init() 
 ```
 
 ## Properties
@@ -21,17 +21,25 @@ public init()
 ### `defaultHome`
 
 ``` swift
-var defaultHome: String = ""
+public static var defaultHome: String = ""
 ```
 
 ### `output`
 
 ``` swift
-var output: OutputFormat = .text
+@Option(
+        name: [.customShort("o"), .customLong("output")],
+        help: "Output format (text|json)"
+    )
+    public var output: OutputFormat = .text
 ```
 
 ### `home`
 
 ``` swift
-var home: String = Self.defaultHome
+@Option(
+        name: [.customLong("home")],
+        help: "directory for config and data"
+    )
+    public var home: String = Self.defaultHome
 ```

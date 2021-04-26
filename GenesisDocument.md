@@ -1,7 +1,7 @@
 # GenesisDocument
 
 ``` swift
-public struct GenesisDocument<AppState: Codable>: Codable
+public struct GenesisDocument<AppState: Codable>: Codable 
 ```
 
 ## Inheritance
@@ -13,13 +13,13 @@ public struct GenesisDocument<AppState: Codable>: Codable
 ### `init(jsonData:)`
 
 ``` swift
-public init(jsonData: Data) throws
+public init(jsonData: Data) throws 
 ```
 
 ### `init(fileAtPath:)`
 
 ``` swift
-public init(fileAtPath path: String) throws
+public init(fileAtPath path: String) throws 
 ```
 
 ## Properties
@@ -27,19 +27,19 @@ public init(fileAtPath path: String) throws
 ### `chainID`
 
 ``` swift
-var chainID: String
+public var chainID: String
 ```
 
 ### `validators`
 
 ``` swift
-var validators: [GenesisValidator]?
+public var validators: [GenesisValidator]?
 ```
 
 ### `appState`
 
 ``` swift
-var appState: AppState?
+public var appState: AppState?
 ```
 
 ## Methods
@@ -47,17 +47,17 @@ var appState: AppState?
 ### `save(atFilePath:)`
 
 ``` swift
-public func save(atFilePath path: String) throws
+public func save(atFilePath path: String) throws 
 ```
 
 ### `validateAndComplete()`
 
 ``` swift
-public mutating func validateAndComplete() throws
+public mutating func validateAndComplete() throws 
 ```
 
 ### `exportGenesisFile(atPath:)`
 
 ``` swift
-mutating public func exportGenesisFile(atPath genesisFilePath: String) throws
+mutating public func exportGenesisFile(atPath genesisFilePath: String) throws 
 ```

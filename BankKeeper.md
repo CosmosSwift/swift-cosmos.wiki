@@ -1,7 +1,7 @@
 # BankKeeper
 
 ``` swift
-public protocol BankKeeper: SendKeeper
+public protocol BankKeeper: SendKeeper 
 ```
 
 ## Inheritance
@@ -13,11 +13,21 @@ public protocol BankKeeper: SendKeeper
 ### delegateCoins(request:​delegatorAddress:​moduleAccountAddress:​amount:​)
 
 ``` swift
-func delegateCoins(request: Request, delegatorAddress: AccountAddress, moduleAccountAddress: AccountAddress, amount: Coins) throws
+func delegateCoins(
+        request: Request,
+        delegatorAddress: AccountAddress,
+        moduleAccountAddress: AccountAddress,
+        amount: Coins
+    ) throws
 ```
 
 ### undelegateCoins(request:​moduleAccountAddress:​delegatorAddress:​amount:​)
 
 ``` swift
-func undelegateCoins(request: Request, moduleAccountAddress: AccountAddress, delegatorAddress: AccountAddress, amount: Coins) throws
+func undelegateCoins(
+        request: Request,
+        moduleAccountAddress: AccountAddress,
+        delegatorAddress: AccountAddress,
+        amount: Coins
+    ) throws
 ```

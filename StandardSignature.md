@@ -1,7 +1,7 @@
 # StandardSignature
 
 ``` swift
-public struct StandardSignature
+public struct StandardSignature 
 ```
 
 ## Inheritance
@@ -13,13 +13,13 @@ public struct StandardSignature
 ### `init(publicKey:signature:)`
 
 ``` swift
-public init(publicKey: PublicKeyProtocol, signature: Data)
+public init(publicKey: PublicKeyProtocol, signature: Data) 
 ```
 
 ### `init(from:)`
 
 ``` swift
-public init(from decoder: Decoder) throws
+public init(from decoder: Decoder) throws 
 ```
 
 ## Properties
@@ -27,13 +27,13 @@ public init(from decoder: Decoder) throws
 ### `publicKey`
 
 ``` swift
-let publicKey: PublicKeyProtocol?
+public let publicKey: PublicKeyProtocol? 
 ```
 
 ### `signature`
 
 ``` swift
-let signature: Data
+public let signature: Data
 ```
 
 ## Methods
@@ -41,5 +41,5 @@ let signature: Data
 ### `encode(to:)`
 
 ``` swift
-public func encode(to encoder: Encoder) throws
+public func encode(to encoder: Encoder) throws 
 ```

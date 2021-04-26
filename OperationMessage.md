@@ -1,7 +1,7 @@
 # OperationMessage
 
 ``` swift
-public struct OperationMessage: Codable
+public struct OperationMessage: Codable 
 ```
 
 ## Inheritance

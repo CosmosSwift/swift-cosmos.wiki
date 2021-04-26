@@ -1,7 +1,7 @@
 # ParamsAppModuleBasic
 
 ``` swift
-public struct ParamsAppModuleBasic: AppModuleBasic
+public struct ParamsAppModuleBasic: AppModuleBasic 
 ```
 
 ## Inheritance
@@ -13,7 +13,7 @@ public struct ParamsAppModuleBasic: AppModuleBasic
 ### `init()`
 
 ``` swift
-public init()
+public init() 
 ```
 
 ## Properties
@@ -21,7 +21,7 @@ public init()
 ### `name`
 
 ``` swift
-var name: String = ParamsKeys.moduleName
+public var name: String = ParamsKeys.moduleName
 ```
 
 ## Methods
@@ -29,7 +29,7 @@ var name: String = ParamsKeys.moduleName
 ### `register(codec:)`
 
 ``` swift
-public func register(codec: Codec)
+public func register(codec: Codec) 
 ```
 
 ### `defaultGenesis()`
@@ -38,7 +38,7 @@ DefaultGenesis returns default genesis state as raw bytes for the params
 module.
 
 ``` swift
-public func defaultGenesis() -> JSON?
+public func defaultGenesis() -> JSON? 
 ```
 
 ### `validateGenesis(json:)`
@@ -46,5 +46,5 @@ public func defaultGenesis() -> JSON?
 ValidateGenesis performs genesis state validation for the params module.
 
 ``` swift
-public func validateGenesis(json: JSON) throws
+public func validateGenesis(json: JSON) throws 
 ```

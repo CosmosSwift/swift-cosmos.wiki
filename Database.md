@@ -1,7 +1,7 @@
 # Database
 
 ``` swift
-public protocol Database
+public protocol Database 
 ```
 
 ## Requirements

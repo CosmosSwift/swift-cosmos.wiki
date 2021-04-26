@@ -1,5 +1,9 @@
-# TransientStoreKeys
+# Extensions on TransientStoreKeys
+
+## Initializers
+
+### `init(_:)`
 
 ``` swift
-public typealias TransientStoreKeys = [String: TransientStoreKey]
+public init(_ names: String...) 
 ```

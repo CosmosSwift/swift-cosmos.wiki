@@ -1,7 +1,7 @@
 # QueryTransaction
 
 ``` swift
-public struct QueryTransaction: ParsableCommand
+public struct QueryTransaction: ParsableCommand 
 ```
 
 ## Inheritance
@@ -13,7 +13,7 @@ public struct QueryTransaction: ParsableCommand
 ### `init()`
 
 ``` swift
-public init()
+public init() 
 ```
 
 ## Properties
@@ -21,7 +21,7 @@ public init()
 ### `configuration`
 
 ``` swift
-var configuration
+public static var configuration 
 ```
 
 ## Methods
@@ -29,5 +29,5 @@ var configuration
 ### `run()`
 
 ``` swift
-public mutating func run() throws
+public mutating func run() throws 
 ```

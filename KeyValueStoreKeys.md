@@ -1,5 +1,9 @@
-# KeyValueStoreKeys
+# Extensions on KeyValueStoreKeys
+
+## Initializers
+
+### `init(_:)`
 
 ``` swift
-public typealias KeyValueStoreKeys = [String: KeyValueStoreKey]
+public init(_ names: String...) 
 ```

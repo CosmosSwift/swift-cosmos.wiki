@@ -1,7 +1,7 @@
 # KeysOptions
 
 ``` swift
-public struct KeysOptions: ParsableArguments
+public struct KeysOptions: ParsableArguments 
 ```
 
 ## Inheritance
@@ -13,7 +13,7 @@ public struct KeysOptions: ParsableArguments
 ### `init()`
 
 ``` swift
-public init()
+public init() 
 ```
 
 ## Properties
@@ -21,5 +21,6 @@ public init()
 ### `keyringBackend`
 
 ``` swift
-var keyringBackend: KeyringBackend = .os
+@Option(name: .customLong("keyring-backend"), help: "Select keyring's backend (os|file|test)")
+    public var keyringBackend: KeyringBackend = .os
 ```

@@ -1,7 +1,7 @@
 # Content
 
 ``` swift
-public protocol Content
+public protocol Content 
 ```
 
 ## Requirements
@@ -9,25 +9,25 @@ public protocol Content
 ### title
 
 ``` swift
-var title: String
+var title: String 
 ```
 
 ### description
 
 ``` swift
-var description: String
+var description: String 
 ```
 
 ### proposalRoute
 
 ``` swift
-var proposalRoute: String
+var proposalRoute: String 
 ```
 
 ### proposalType
 
 ``` swift
-var proposalType: String
+var proposalType: String 
 ```
 
 ### validateBasic()
@@ -39,31 +39,31 @@ func validateBasic() throws
 ### string
 
 ``` swift
-var string: String
+var string: String 
 ```
 
 ### title
 
 ``` swift
-var title: String
+var title: String 
 ```
 
 ### description
 
 ``` swift
-var description: String
+var description: String 
 ```
 
 ### proposalRoute
 
 ``` swift
-var proposalRoute: String
+var proposalRoute: String 
 ```
 
 ### proposalType
 
 ``` swift
-var proposalType: String
+var proposalType: String 
 ```
 
 ### validateBasic()
@@ -75,5 +75,5 @@ func validateBasic() throws
 ### string
 
 ``` swift
-var string: String
+var string: String 
 ```

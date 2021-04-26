@@ -1,7 +1,7 @@
 # BaseApp.Router
 
 ``` swift
-public final class Router: Cosmos.Router
+public final class Router: Cosmos.Router 
 ```
 
 ## Inheritance
@@ -13,11 +13,11 @@ public final class Router: Cosmos.Router
 ### `addRoute(path:handler:)`
 
 ``` swift
-public func addRoute(path: String, handler: @escaping Handler)
+public func addRoute(path: String, handler: @escaping Handler) 
 ```
 
 ### `route(request:path:)`
 
 ``` swift
-public func route(request: Request, path: String) -> Handler?
+public func route(request: Request, path: String) -> Handler? 
 ```

@@ -1,7 +1,7 @@
 # Address
 
 ``` swift
-public protocol Address: Codable, CustomStringConvertible
+public protocol Address: Codable, CustomStringConvertible 
 ```
 
 ## Inheritance
@@ -19,7 +19,7 @@ func equals(_ other: Address) -> Bool
 ### isEmpty
 
 ``` swift
-var isEmpty: Bool
+var isEmpty: Bool 
 ```
 
 ### marshal()
@@ -37,5 +37,5 @@ func marshalJSON() throws -> Data
 ### data
 
 ``` swift
-var data: Data
+var data: Data 
 ```

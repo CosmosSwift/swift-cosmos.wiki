@@ -1,7 +1,7 @@
 # KeysCommand
 
 ``` swift
-public struct KeysCommand: ParsableCommand
+public struct KeysCommand: ParsableCommand 
 ```
 
 ## Inheritance
@@ -13,7 +13,7 @@ public struct KeysCommand: ParsableCommand
 ### `init()`
 
 ``` swift
-public init()
+public init() 
 ```
 
 ## Properties
@@ -21,17 +21,17 @@ public init()
 ### `defaultHome`
 
 ``` swift
-var defaultHome: String!
+public static var defaultHome: String!
 ```
 
 ### `codec`
 
 ``` swift
-var codec: Codec!
+public static var codec: Codec!
 ```
 
 ### `configuration`
 
 ``` swift
-var configuration
+public static var configuration 
 ```

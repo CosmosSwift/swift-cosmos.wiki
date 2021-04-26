@@ -1,7 +1,7 @@
 # StoreType
 
 ``` swift
-public enum StoreType
+public enum StoreType 
 ```
 
 ## Enumeration Cases

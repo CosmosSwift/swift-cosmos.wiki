@@ -1,7 +1,7 @@
 # Result
 
 ``` swift
-public struct Result: Codable
+public struct Result: Codable 
 ```
 
 ## Inheritance
@@ -13,5 +13,9 @@ public struct Result: Codable
 ### `init(data:log:events:)`
 
 ``` swift
-public init(data: Data = Data(), log: String = "", events: Events = [])
+public init(
+        data: Data = Data(),
+        log: String = "",
+        events: Events = []
+    ) 
 ```

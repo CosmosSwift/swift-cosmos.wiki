@@ -1,7 +1,7 @@
 # CosmosClient
 
 ``` swift
-public struct CosmosClient
+public struct CosmosClient 
 ```
 
 ## Initializers
@@ -9,13 +9,13 @@ public struct CosmosClient
 ### `init(url:httpClient:)`
 
 ``` swift
-public init(url: String, httpClient: HTTPClient)
+public init(url: String, httpClient: HTTPClient) 
 ```
 
 ### `init(url:eventLoopGroupProvider:)`
 
 ``` swift
-public init(url: String, eventLoopGroupProvider: HTTPClient.EventLoopGroupProvider)
+public init(url: String, eventLoopGroupProvider: HTTPClient.EventLoopGroupProvider) 
 ```
 
 ## Properties
@@ -23,7 +23,7 @@ public init(url: String, eventLoopGroupProvider: HTTPClient.EventLoopGroupProvid
 ### `client`
 
 ``` swift
-let client: HTTPClient
+public let client: HTTPClient
 ```
 
 ## Methods
@@ -31,17 +31,17 @@ let client: HTTPClient
 ### `query(path:height:prove:)`
 
 ``` swift
-public func query<ResponsePayload: Codable>(path: String, height: Int64 = 0, prove: Bool = false) -> Swift.Result<(ResponsePayload, Int64), ErrorWrapper>
+public func query<ResponsePayload: Codable>(path: String, height: Int64 = 0, prove: Bool = false) -> Swift.Result<(ResponsePayload, Int64), ErrorWrapper> 
 ```
 
 ### `queryWithData(path:data:height:prove:)`
 
 ``` swift
-public func queryWithData(path: String, data: Data?, height: Int64, prove: Bool) -> Swift.Result<(Data, Int64), ErrorWrapper>
+public func queryWithData(path: String, data: Data?, height: Int64, prove: Bool) -> Swift.Result<(Data, Int64), ErrorWrapper> 
 ```
 
 ### `queryWithPayload(path:data:height:prove:)`
 
 ``` swift
-public func queryWithPayload<Payload: Codable, ResponsePayload: Codable>(path: String, data: Payload?, height: Int64, prove: Bool) -> Swift.Result<(ResponsePayload, Int64), ErrorWrapper>
+public func queryWithPayload<Payload: Codable, ResponsePayload: Codable>(path: String, data: Payload?, height: Int64, prove: Bool) -> Swift.Result<(ResponsePayload, Int64), ErrorWrapper> 
 ```

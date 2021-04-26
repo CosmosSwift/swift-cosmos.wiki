@@ -1,5 +1,5 @@
 # KeybaseOptions
 
 ``` swift
-public struct KeybaseOptions
+public struct KeybaseOptions 
 ```

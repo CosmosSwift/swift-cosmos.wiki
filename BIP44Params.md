@@ -1,7 +1,7 @@
 # BIP44Params
 
 ``` swift
-public struct BIP44Params: Codable, CustomStringConvertible
+public struct BIP44Params: Codable, CustomStringConvertible 
 ```
 
 ## Inheritance
@@ -13,5 +13,5 @@ public struct BIP44Params: Codable, CustomStringConvertible
 ### `description`
 
 ``` swift
-var description: String
+public var description: String 
 ```

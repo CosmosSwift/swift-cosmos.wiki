@@ -1,7 +1,7 @@
 # CacheMultiStore
 
 ``` swift
-public protocol CacheMultiStore: MultiStore, CacheWrap
+public protocol CacheMultiStore: MultiStore, CacheWrap 
 ```
 
 ## Inheritance

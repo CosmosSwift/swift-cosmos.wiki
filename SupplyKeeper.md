@@ -1,7 +1,7 @@
 # SupplyKeeper
 
 ``` swift
-public struct SupplyKeeper
+public struct SupplyKeeper 
 ```
 
 ## Initializers
@@ -9,7 +9,13 @@ public struct SupplyKeeper
 ### `init(codec:storeKey:accountKeeper:bankKeeper:moduleAccountPermissions:)`
 
 ``` swift
-public init(codec: Codec, storeKey: StoreKey, accountKeeper: AccountKeeper, bankKeeper: BankKeeper, moduleAccountPermissions: [String: [String]])
+public init(
+        codec: Codec,
+        storeKey: StoreKey,
+        accountKeeper: AccountKeeper,
+        bankKeeper: BankKeeper,
+        moduleAccountPermissions: [String: [String]]
+    ) 
 ```
 
 ## Methods
@@ -17,17 +23,17 @@ public init(codec: Codec, storeKey: StoreKey, accountKeeper: AccountKeeper, bank
 ### `moduleAccount(request:moduleName:)`
 
 ``` swift
-public func moduleAccount(request: Request, moduleName: String) -> ModuleAccount?
+public func moduleAccount(request: Request, moduleName: String) -> ModuleAccount? 
 ```
 
 ### `setModuleAccount(request:moduleAccount:)`
 
 ``` swift
-public func setModuleAccount(request: Request, moduleAccount: ModuleAccount)
+public func setModuleAccount(request: Request, moduleAccount: ModuleAccount) 
 ```
 
 ### `makeQuerier()`
 
 ``` swift
-public func makeQuerier() -> Querier
+public func makeQuerier() -> Querier 
 ```

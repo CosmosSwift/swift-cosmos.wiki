@@ -1,7 +1,7 @@
 # Store
 
 ``` swift
-public protocol Store: CacheWrapper
+public protocol Store: CacheWrapper 
 ```
 
 ## Inheritance
@@ -13,5 +13,5 @@ public protocol Store: CacheWrapper
 ### storeType
 
 ``` swift
-var storeType: StoreType
+var storeType: StoreType 
 ```

@@ -1,7 +1,7 @@
 # KeyType
 
 ``` swift
-public enum KeyType
+public enum KeyType: UInt, CustomStringConvertible 
 ```
 
 ## Inheritance
@@ -13,25 +13,25 @@ public enum KeyType
 ### `local`
 
 ``` swift
-case local
+case local = 0
 ```
 
 ### `ledger`
 
 ``` swift
-case ledger
+case ledger = 1
 ```
 
 ### `offline`
 
 ``` swift
-case offline
+case offline = 2
 ```
 
 ### `multi`
 
 ``` swift
-case multi
+case multi = 3
 ```
 
 ## Properties
@@ -39,5 +39,5 @@ case multi
 ### `description`
 
 ``` swift
-var description: String
+public var description: String 
 ```

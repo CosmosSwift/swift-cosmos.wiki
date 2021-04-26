@@ -1,7 +1,7 @@
 # StoreUpgrades
 
 ``` swift
-public struct StoreUpgrades: Codable
+public struct StoreUpgrades: Codable  
 ```
 
 ## Inheritance

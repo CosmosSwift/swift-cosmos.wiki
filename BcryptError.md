@@ -1,7 +1,7 @@
 # BcryptError
 
 ``` swift
-public enum BcryptError
+public enum BcryptError : Error, CustomStringConvertible, LocalizedError 
 ```
 
 ## Inheritance
@@ -39,11 +39,11 @@ case invalidHash
 ### `errorDescription`
 
 ``` swift
-var errorDescription: String?
+public var errorDescription: String? 
 ```
 
 ### `description`
 
 ``` swift
-var description: String
+public var description: String 
 ```

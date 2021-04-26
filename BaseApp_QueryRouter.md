@@ -1,7 +1,7 @@
 # BaseApp.QueryRouter
 
 ``` swift
-public final class QueryRouter: Cosmos.QueryRouter
+public final class QueryRouter: Cosmos.QueryRouter 
 ```
 
 ## Inheritance
@@ -13,11 +13,11 @@ public final class QueryRouter: Cosmos.QueryRouter
 ### `addRoute(path:querier:)`
 
 ``` swift
-public func addRoute(path: String, querier: @escaping Querier)
+public func addRoute(path: String, querier: @escaping Querier) 
 ```
 
 ### `route(path:)`
 
 ``` swift
-public func route(path: String) -> Querier?
+public func route(path: String) -> Querier? 
 ```

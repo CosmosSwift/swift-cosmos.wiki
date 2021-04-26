@@ -1,5 +1,5 @@
 # validatorUpdateDelay
 
 ``` swift
-let validatorUpdateDelay: Int64 = 1
+public let validatorUpdateDelay: Int64 = 1
 ```

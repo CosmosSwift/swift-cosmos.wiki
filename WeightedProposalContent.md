@@ -1,5 +1,5 @@
 # WeightedProposalContent
 
 ``` swift
-public struct WeightedProposalContent
+public struct WeightedProposalContent 
 ```

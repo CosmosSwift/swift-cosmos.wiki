@@ -1,7 +1,7 @@
 # KeyringBackend
 
 ``` swift
-public enum KeyringBackend
+public enum KeyringBackend: String, ExpressibleByArgument 
 ```
 
 ## Inheritance
@@ -13,29 +13,29 @@ public enum KeyringBackend
 ### `file`
 
 ``` swift
-case file
+case file = "file"
 ```
 
 ### `os`
 
 ``` swift
-case os
+case os = "os"
 ```
 
 ### `keyWallet`
 
 ``` swift
-case keyWallet
+case keyWallet = "kwallet"
 ```
 
 ### `pass`
 
 ``` swift
-case pass
+case pass = "pass"
 ```
 
 ### `test`
 
 ``` swift
-case test
+case test = "test"
 ```

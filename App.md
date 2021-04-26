@@ -1,7 +1,7 @@
 # App
 
 ``` swift
-public protocol App
+public protocol App 
 ```
 
 ## Requirements
@@ -11,13 +11,13 @@ public protocol App
 The assigned name of the app.
 
 ``` swift
-var name: String
+var name: String 
 ```
 
 ### codec
 
 ``` swift
-var codec: Codec
+var codec: Codec 
 ```
 
 ### beginBlocker(request:​beginBlockRequest:​)
@@ -47,17 +47,20 @@ func load(height: Int64) throws
 ### exportAppStateAndValidators(forZeroHeight:​jailWhiteList:​)
 
 ``` swift
-func exportAppStateAndValidators(forZeroHeight: Bool, jailWhiteList: [String]) throws -> (JSON, [GenesisValidator])
+func exportAppStateAndValidators(
+        forZeroHeight: Bool,
+        jailWhiteList: [String]
+    ) throws -> (JSON, [GenesisValidator])
 ```
 
 ### moduleAccountAddresses
 
 ``` swift
-var moduleAccountAddresses: [String: Bool]
+static var moduleAccountAddresses: [String: Bool] 
 ```
 
 ### simulationManager
 
 ``` swift
-var simulationManager: SimulationManager?
+var simulationManager: SimulationManager? 
 ```

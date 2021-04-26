@@ -1,7 +1,7 @@
 # AuthGenesisState
 
 ``` swift
-public struct AuthGenesisState: Codable, AppState
+public struct AuthGenesisState: Codable, AppState 
 ```
 
 ## Inheritance
@@ -13,7 +13,7 @@ public struct AuthGenesisState: Codable, AppState
 ### `init(default:)`
 
 ``` swift
-public init(default: Void)
+public init(default:Void) 
 ```
 
 ## Properties
@@ -21,17 +21,17 @@ public init(default: Void)
 ### `metatype`
 
 ``` swift
-var metatype: String
+static public var metatype: String 
 ```
 
 ### `parameters`
 
 ``` swift
-var parameters: AuthParameters
+public var parameters: AuthParameters
 ```
 
 ### `accounts`
 
 ``` swift
-var accounts: [BaseAccount]
+public var accounts: [BaseAccount]
 ```

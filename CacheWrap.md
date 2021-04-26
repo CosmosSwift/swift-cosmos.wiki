@@ -1,7 +1,7 @@
 # CacheWrap
 
 ``` swift
-public protocol CacheWrap: CacheWrapper
+public protocol CacheWrap: CacheWrapper 
 ```
 
 ## Inheritance

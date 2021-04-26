@@ -1,7 +1,7 @@
 # Flags.NodeURL.URLScheme
 
 ``` swift
-public enum URLScheme
+public enum URLScheme: String 
 ```
 
 ## Inheritance

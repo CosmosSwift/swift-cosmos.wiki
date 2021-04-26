@@ -1,5 +1,5 @@
 # protoBaseAccount()
 
 ``` swift
-public func protoBaseAccount() -> AccountProtocol
+public func protoBaseAccount() -> AccountProtocol 
 ```

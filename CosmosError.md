@@ -1,7 +1,7 @@
 # CosmosError
 
 ``` swift
-public struct CosmosError: Swift.Error, Equatable
+public struct CosmosError: Swift.Error, Equatable 
 ```
 
 ## Inheritance
@@ -13,7 +13,7 @@ public struct CosmosError: Swift.Error, Equatable
 ### `init(codespace:code:description:)`
 
 ``` swift
-public init(codespace: String, code: UInt32, description: String)
+public init(codespace: String, code: UInt32, description: String) 
 ```
 
 ## Properties
@@ -21,43 +21,43 @@ public init(codespace: String, code: UInt32, description: String)
 ### `` `internal` ``
 
 ``` swift
-let `internal`
+public static let `internal` 
 ```
 
 ### `unknownRequest`
 
 ``` swift
-let unknownRequest
+public static let unknownRequest 
 ```
 
 ### `invalidAddress`
 
 ``` swift
-let invalidAddress
+public static let invalidAddress 
 ```
 
 ### `invalidCoins`
 
 ``` swift
-let invalidCoins
+public static let invalidCoins 
 ```
 
 ### `outOfGas`
 
 ``` swift
-let outOfGas
+public static let outOfGas 
 ```
 
 ### `invalidRequest`
 
 ``` swift
-let invalidRequest
+public static let invalidRequest 
 ```
 
 ### `invalidTransaction`
 
 ``` swift
-let invalidTransaction
+public static let invalidTransaction 
 ```
 
 ## Methods
@@ -65,11 +65,11 @@ let invalidTransaction
 ### `register(codespace:code:description:)`
 
 ``` swift
-public static func register(codespace: String, code: UInt32, description: String) -> CosmosError
+public static func register(codespace: String, code: UInt32, description: String) -> CosmosError 
 ```
 
 ### `wrap(error:description:)`
 
 ``` swift
-static public func wrap(error: Swift.Error, description: String) -> Swift.Error
+static public func wrap(error: Swift.Error, description: String) -> Swift.Error 
 ```

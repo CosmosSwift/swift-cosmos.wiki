@@ -1,7 +1,7 @@
 # FeeStructure
 
 ``` swift
-public enum FeeStructure
+public enum FeeStructure 
 ```
 
 ## Enumeration Cases
@@ -9,11 +9,11 @@ public enum FeeStructure
 ### `fees`
 
 ``` swift
-case fees(: Coins)
+case fees(Coins)
 ```
 
 ### `gasPrice`
 
 ``` swift
-case gasPrice(: [DecimalCoin])
+case gasPrice([DecimalCoin])
 ```

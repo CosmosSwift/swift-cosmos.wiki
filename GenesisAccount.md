@@ -1,7 +1,7 @@
 # GenesisAccount
 
 ``` swift
-public protocol GenesisAccount: AccountProtocol
+public protocol GenesisAccount: AccountProtocol 
 ```
 
 ## Inheritance

@@ -1,7 +1,7 @@
 # BaseAppKeys
 
 ``` swift
-public enum BaseAppKeys
+public enum BaseAppKeys 
 ```
 
 ## Properties
@@ -9,5 +9,5 @@ public enum BaseAppKeys
 ### `mainStoreKey`
 
 ``` swift
-let mainStoreKey = "main"
+public static let mainStoreKey = "main"
 ```

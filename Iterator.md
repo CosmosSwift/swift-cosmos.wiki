@@ -1,7 +1,7 @@
 # Iterator
 
 ``` swift
-public protocol Iterator
+public protocol Iterator 
 ```
 
 ## Requirements
@@ -9,13 +9,13 @@ public protocol Iterator
 ### domain
 
 ``` swift
-var domain: (start: Data, end: Data)
+var domain: (start: Data, end: Data) 
 ```
 
 ### isValid
 
 ``` swift
-var isValid: Bool
+var isValid: Bool 
 ```
 
 ### next()
@@ -27,19 +27,19 @@ mutating func next()
 ### key
 
 ``` swift
-var key: Data
+var key: Data 
 ```
 
 ### value
 
 ``` swift
-var value: Data
+var value: Data 
 ```
 
 ### error
 
 ``` swift
-var error: Error?
+var error: Error? 
 ```
 
 ### close()

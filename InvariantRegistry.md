@@ -1,7 +1,7 @@
 # InvariantRegistry
 
 ``` swift
-public protocol InvariantRegistry
+public protocol InvariantRegistry  
 ```
 
 ## Requirements

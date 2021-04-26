@@ -1,7 +1,7 @@
 # StakingKeeper
 
 ``` swift
-public class StakingKeeper
+public class StakingKeeper 
 ```
 
 ## Initializers
@@ -9,7 +9,12 @@ public class StakingKeeper
 ### `init(codec:key:supplyKeeper:paramstore:)`
 
 ``` swift
-public init(codec: Codec, key: StoreKey, supplyKeeper: SupplyKeeper, paramstore: Subspace)
+public init(
+        codec: Codec,
+        key: StoreKey,
+        supplyKeeper: SupplyKeeper,
+        paramstore: Subspace
+    ) 
 ```
 
 ## Methods
@@ -17,5 +22,6 @@ public init(codec: Codec, key: StoreKey, supplyKeeper: SupplyKeeper, paramstore:
 ### `setHooks(_:)`
 
 ``` swift
-@discardableResult public func setHooks(_ hooks: StakingHooks) -> StakingKeeper
+@discardableResult
+    public func setHooks(_ hooks: StakingHooks) -> StakingKeeper 
 ```

@@ -1,7 +1,7 @@
 # GenerateGenesisTransactionCommand
 
 ``` swift
-public struct GenerateGenesisTransactionCommand: ParsableCommand
+public struct GenerateGenesisTransactionCommand: ParsableCommand 
 ```
 
 ## Inheritance
@@ -13,7 +13,7 @@ public struct GenerateGenesisTransactionCommand: ParsableCommand
 ### `init()`
 
 ``` swift
-public init()
+public init() 
 ```
 
 ## Properties
@@ -21,5 +21,5 @@ public init()
 ### `configuration`
 
 ``` swift
-var configuration
+public static var configuration 
 ```

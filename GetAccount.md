@@ -1,7 +1,7 @@
 # GetAccount
 
 ``` swift
-public struct GetAccount: ParsableCommand
+public struct GetAccount: ParsableCommand 
 ```
 
 ## Inheritance
@@ -13,7 +13,7 @@ public struct GetAccount: ParsableCommand
 ### `init()`
 
 ``` swift
-public init()
+public init() 
 ```
 
 ## Properties
@@ -21,7 +21,7 @@ public init()
 ### `configuration`
 
 ``` swift
-let configuration
+public static let configuration 
 ```
 
 ## Methods
@@ -29,5 +29,5 @@ let configuration
 ### `run()`
 
 ``` swift
-public mutating func run() throws
+public mutating func run() throws 
 ```

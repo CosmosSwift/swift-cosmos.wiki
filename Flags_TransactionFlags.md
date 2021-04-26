@@ -1,7 +1,7 @@
 # Flags.TransactionFlags
 
 ``` swift
-public struct TransactionFlags: ParsableArguments
+public struct TransactionFlags: ParsableArguments 
 ```
 
 ## Inheritance
@@ -13,7 +13,7 @@ public struct TransactionFlags: ParsableArguments
 ### `init()`
 
 ``` swift
-public init()
+public init() 
 ```
 
 ## Properties
@@ -21,125 +21,146 @@ public init()
 ### `node`
 
 ``` swift
-var node: NodeURL = .init()!
+@Option(help: "<host>:<port> to Tendermint RPC interface for this chain")
+        public var node: NodeURL = .init()!
 ```
 
 ### `height`
 
 ``` swift
-var height: Int = 0
+@Option(help: "Use a specific height to query state at (this can error if the node is pruning state)")
+        public var height: Int = 0
 ```
 
 ### `chainId`
 
 ``` swift
-var chainId: String
+@Option(help: "The network chain ID")
+        public var chainId: String 
 ```
 
 ### `keyringDir`
 
 ``` swift
-var keyringDir: String?
+@Option(help: "The client Keyring directory; if omitted, the default 'home' directory will be used")
+        public var keyringDir: String? 
 ```
 
 ### `from`
 
 ``` swift
-var from: AddressOrName
+@Option(help: "Name or address of private key with which to sign")
+        public var from: AddressOrName 
 ```
 
 ### `accountNumber`
 
 ``` swift
-var accountNumber: UInt64?
+@Option(name: .customShort("a"), help:"The account number of the signing account (offline mode only)")
+        public var accountNumber: UInt64? 
 ```
 
 ### `sequence`
 
 ``` swift
-var sequence: UInt64?
+@Option(name: .customShort("s"), help: "The sequence number of the signing account (offline mode only)")
+        public var sequence: UInt64? 
 ```
 
 ### `memo`
 
 ``` swift
-var memo: String?
+@Option(help: "Memo to send along with transaction")
+        public var memo: String? 
 ```
 
 ### `fees`
 
 ``` swift
-var fees: Coin?
+@Option(help: "Fees to pay along with transaction; eg: 10uatom")
+        public var fees: Coin? 
 ```
 
 ### `gasPrice`
 
 ``` swift
-var gasPrice: DecimalCoin?
+@Option(help: "Gas prices in decimal format to determine the transaction fee (e.g. 0.1uatom)")
+        public var gasPrice: DecimalCoin?
 ```
 
 ### `useLedger`
 
 ``` swift
-var useLedger: Bool = false
+@Flag(help: "Use a connected Ledger device")
+        public var useLedger: Bool = false
 ```
 
 ### `gasAdjustment`
 
 ``` swift
-var gasAdjustment: Float64 = 1.0
+@Option(help: "adjustment factor to be multiplied against the estimate returned by the tx simulation; if the gas limit is set manually this flag is ignored ")
+        public var gasAdjustment: Float64 = 1.0
 ```
 
 ### `broadcastMode`
 
 ``` swift
-var broadcastMode: BroadcastMode = .sync
+@Option(name: .customShort("b"), help: "Transaction broadcasting mode (sync|async|block)")
+        public var broadcastMode: BroadcastMode = .sync 
 ```
 
 ### `dryRun`
 
 ``` swift
-var dryRun: Bool = false
+@Flag(help: "ignore the --gas flag and perform a simulation of a transaction, but don't broadcast it")
+        public var dryRun: Bool = false
 ```
 
 ### `generateOnly`
 
 ``` swift
-var generateOnly: Bool = false
+@Flag(help: "Build an unsigned transaction and write it to STDOUT (when enabled, the local Keybase is not accessible)")
+        public var generateOnly: Bool = false
 ```
 
 ### `offline`
 
 ``` swift
-var offline: Bool = false
+@Flag(help: "Offline mode (does not allow any online functionality")
+        public var offline: Bool = false
 ```
 
 ### `skipConfirmation`
 
 ``` swift
-var skipConfirmation: Bool = false
+@Flag(name: .customShort("y"), help: "Skip tx broadcasting prompt confirmation")
+        public var skipConfirmation: Bool = false
 ```
 
 ### `keyringBackend`
 
 ``` swift
-var keyringBackend: KeyringBackend = .os
+@Option(help: "Select keyring's backend (os|file|kwallet|pass|test)")
+        public var keyringBackend: KeyringBackend = .os
 ```
 
 ### `signMode`
 
 ``` swift
-var signMode: SignMode = .direct
+@Option(help: "Choose sign mode (direct|amino-json), this is an advanced feature")
+        public var signMode: SignMode = .direct 
 ```
 
 ### `timeOutHeight`
 
 ``` swift
-var timeOutHeight: UInt64?
+@Option(help: "Set a block timeout height to prevent the tx from being committed past a certain height")
+        public var timeOutHeight: UInt64? 
 ```
 
 ### `gas`
 
 ``` swift
-var gas: GasLimitPerTransaction
+@Option(help: "gas limit to set per-transaction; set to \(GasLimitPerTransaction.auto) to calculate sufficient gas automatically (default \(GasLimitPerTransaction.limit)")
+        public var gas: GasLimitPerTransaction 
 ```

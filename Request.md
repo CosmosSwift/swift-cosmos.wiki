@@ -4,7 +4,7 @@ Request is an immutable object contains all information needed to
 process a request.
 
 ``` swift
-public final class Request
+public final class Request 
 ```
 
 ## Properties
@@ -12,25 +12,25 @@ public final class Request
 ### `header`
 
 ``` swift
-var header: Header
+public var header: Header
 ```
 
 ### `logger`
 
 ``` swift
-let logger: Logger
+public let logger: Logger
 ```
 
 ### `gasMeter`
 
 ``` swift
-var gasMeter: GasMeter
+public var gasMeter: GasMeter
 ```
 
 ### `eventManager`
 
 ``` swift
-var eventManager: EventManager
+public var eventManager:  EventManager
 ```
 
 ## Methods
@@ -38,11 +38,11 @@ var eventManager: EventManager
 ### `keyValueStore(key:)`
 
 ``` swift
-public func keyValueStore(key: StoreKey) -> KeyValueStore
+public func keyValueStore(key: StoreKey) -> KeyValueStore 
 ```
 
 ### `transientStore(key:)`
 
 ``` swift
-public func transientStore(key: StoreKey) -> KeyValueStore
+public func transientStore(key: StoreKey) -> KeyValueStore 
 ```

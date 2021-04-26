@@ -1,7 +1,7 @@
 # Output
 
 ``` swift
-public struct Output: Codable
+public struct Output: Codable 
 ```
 
 ## Inheritance

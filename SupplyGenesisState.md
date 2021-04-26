@@ -1,7 +1,7 @@
 # SupplyGenesisState
 
 ``` swift
-public struct SupplyGenesisState: Codable, AppState
+public struct SupplyGenesisState: Codable, AppState 
 ```
 
 ## Inheritance
@@ -13,13 +13,13 @@ public struct SupplyGenesisState: Codable, AppState
 ### `init(supply:)`
 
 ``` swift
-public init(supply: Coins)
+public init(supply: Coins) 
 ```
 
 ### `init(default:)`
 
 ``` swift
-public init(default: Void)
+public init(default:Void) 
 ```
 
 ## Properties
@@ -27,11 +27,11 @@ public init(default: Void)
 ### `metatype`
 
 ``` swift
-var metatype: String
+static public  var metatype: String 
 ```
 
 ### `supply`
 
 ``` swift
-var supply: Coins
+public var supply: Coins
 ```

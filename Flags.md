@@ -1,5 +1,5 @@
 # Flags
 
 ``` swift
-public enum Flags
+public enum Flags 
 ```

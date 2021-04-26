@@ -1,5 +1,5 @@
 # formatDateData(date:)
 
 ``` swift
-public func formatDateData(date: Date) -> Data
+public func formatDateData(date: Date) -> Data 
 ```

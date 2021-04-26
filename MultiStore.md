@@ -1,7 +1,7 @@
 # MultiStore
 
 ``` swift
-public protocol MultiStore: Store
+public protocol MultiStore: Store 
 ```
 
 ## Inheritance
@@ -13,7 +13,7 @@ public protocol MultiStore: Store
 ### cacheMultiStore
 
 ``` swift
-var cacheMultiStore: CacheMultiStore
+var cacheMultiStore: CacheMultiStore 
 ```
 
 ### cacheMultiStore(withVersion:​)
@@ -37,17 +37,21 @@ func keyValueStore(key: StoreKey) -> KeyValueStore
 ### isTracingEnabled
 
 ``` swift
-var isTracingEnabled: Bool
+var isTracingEnabled: Bool 
 ```
 
 ### set(tracer:​)
 
 ``` swift
-@discardableResult func set(tracer: Writer?) -> MultiStore
+@discardableResult
+    func set(tracer: Writer?) -> MultiStore
 ```
 
 ### set(tracingContext:​)
 
 ``` swift
-@discardableResult func set(tracingContext: TraceContext) -> MultiStore
+@discardableResult
+    // TODO: Check if it's OK to discard the result
+    // TODO: Maybe we don't need to return anything
+    func set(tracingContext: TraceContext) -> MultiStore
 ```

@@ -1,7 +1,7 @@
 # TransactionBuilder
 
 ``` swift
-public struct TransactionBuilder<Tx: Transaction>
+public struct TransactionBuilder<Tx: Transaction> 
 ```
 
 ## Initializers
@@ -9,7 +9,17 @@ public struct TransactionBuilder<Tx: Transaction>
 ### `init(transactionEncoder:accountNumber:sequence:gas:gasAdjustment:simulateAndExecute:chainID:memo:feeStructure:)`
 
 ``` swift
-public init(transactionEncoder: @escaping TransactionEncoder, accountNumber: UInt64, sequence: UInt64, gas: Flags.TransactionFlags.GasLimitPerTransaction, gasAdjustment: Double, simulateAndExecute: Bool, chainID: String, memo: String, feeStructure: FeeStructure) throws
+public init(
+        transactionEncoder: @escaping TransactionEncoder,
+        accountNumber: UInt64,
+        sequence: UInt64,
+        gas: Flags.TransactionFlags.GasLimitPerTransaction,
+        gasAdjustment: Double,
+        simulateAndExecute: Bool,
+        chainID: String,
+        memo: String,
+        feeStructure: FeeStructure
+    ) throws 
 ```
 
 ## Properties
@@ -17,49 +27,49 @@ public init(transactionEncoder: @escaping TransactionEncoder, accountNumber: UIn
 ### `transactionEncoder`
 
 ``` swift
-let transactionEncoder: TransactionEncoder
+public let transactionEncoder: TransactionEncoder
 ```
 
 ### `keybase`
 
 ``` swift
-var keybase: Keybase?
+public var keybase: Keybase?
 ```
 
 ### `accountNumber`
 
 ``` swift
-let accountNumber: UInt64
+public let accountNumber: UInt64
 ```
 
 ### `sequence`
 
 ``` swift
-let sequence: UInt64
+public let sequence: UInt64
 ```
 
 ### `gas`
 
 ``` swift
-let gas: Flags.TransactionFlags.GasLimitPerTransaction
+public let gas: Flags.TransactionFlags.GasLimitPerTransaction
 ```
 
 ### `chainID`
 
 ``` swift
-let chainID: String
+public let chainID: String
 ```
 
 ### `memo`
 
 ``` swift
-let memo: String
+public let memo: String
 ```
 
 ### `feeStructure`
 
 ``` swift
-let feeStructure: FeeStructure
+public let feeStructure: FeeStructure
 ```
 
 ## Methods
@@ -67,5 +77,5 @@ let feeStructure: FeeStructure
 ### `buildAndSign(name:passPhrase:messages:)`
 
 ``` swift
-public func buildAndSign(name: String, passPhrase: String, messages: [Message]) throws -> Data
+public func buildAndSign(name: String, passPhrase: String, messages: [Message]) throws -> Data 
 ```

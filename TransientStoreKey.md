@@ -1,7 +1,7 @@
 # TransientStoreKey
 
 ``` swift
-public final class TransientStoreKey: StoreKey
+public final class TransientStoreKey: StoreKey 
 ```
 
 ## Inheritance
@@ -13,5 +13,5 @@ public final class TransientStoreKey: StoreKey
 ### `description`
 
 ``` swift
-var description: String
+public override var description: String 
 ```

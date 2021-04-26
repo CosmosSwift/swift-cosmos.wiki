@@ -1,7 +1,7 @@
 # BankGenesisState
 
 ``` swift
-public struct BankGenesisState: Codable, AppState
+public struct BankGenesisState: Codable, AppState 
 ```
 
 ## Inheritance
@@ -13,7 +13,7 @@ public struct BankGenesisState: Codable, AppState
 ### `init(default:)`
 
 ``` swift
-public init(default: Void)
+public init(default: Void) 
 ```
 
 ## Properties
@@ -21,11 +21,11 @@ public init(default: Void)
 ### `metatype`
 
 ``` swift
-var metatype: String
+public static var metatype: String 
 ```
 
 ### `` `default` ``
 
 ``` swift
-var `default`: BankGenesisState
+static var `default`: BankGenesisState 
 ```

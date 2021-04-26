@@ -1,7 +1,7 @@
 # Prefix
 
 ``` swift
-public enum Prefix
+public enum Prefix: String, ExpressibleByArgument 
 ```
 
 ## Inheritance
@@ -13,35 +13,35 @@ public enum Prefix
 ### `account`
 
 ``` swift
-case account
+case account = "acc"
 ```
 
 ### `validator`
 
 ``` swift
-case validator
+case validator = "val"
 ```
 
 ### `consensus`
 
 ``` swift
-case consensus
+case consensus = "cons"
 ```
 
 ### `publicKey`
 
 ``` swift
-case publicKey
+case publicKey = "pub"
 ```
 
 ### `` `operator` ``
 
 ``` swift
-case `operator`
+case `operator` = "oper"
 ```
 
 ### `address`
 
 ``` swift
-case address
+case address = "addr"
 ```

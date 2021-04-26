@@ -1,7 +1,7 @@
 # Flags.TransactionFlags.AddressOrName
 
 ``` swift
-public enum AddressOrName
+public enum AddressOrName: ExpressibleByArgument 
 ```
 
 ## Inheritance
@@ -13,7 +13,7 @@ public enum AddressOrName
 ### `init?(argument:)`
 
 ``` swift
-public init?(argument: String)
+public init?(argument: String) 
 ```
 
 ## Enumeration Cases
@@ -21,11 +21,11 @@ public init?(argument: String)
 ### `name`
 
 ``` swift
-case name(: String)
+case name(String)
 ```
 
 ### `address`
 
 ``` swift
-case address(: AccountAddress)
+case address(AccountAddress)
 ```

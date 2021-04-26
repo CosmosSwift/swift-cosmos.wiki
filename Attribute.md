@@ -1,7 +1,7 @@
 # Attribute
 
 ``` swift
-public struct Attribute: Codable
+public struct Attribute: Codable 
 ```
 
 ## Inheritance
@@ -13,5 +13,5 @@ public struct Attribute: Codable
 ### `init(key:value:)`
 
 ``` swift
-public init(key: String, value: String?)
+public init(key: String, value: String?) 
 ```

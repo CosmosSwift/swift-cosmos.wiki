@@ -1,7 +1,7 @@
 # NodeStorageDBWrapper
 
 ``` swift
-public struct NodeStorageDBWrapper<Storage: NodeStorageProtocol>: Database where Storage.Node.Key == Data, Storage.Node.Value == Data
+public struct NodeStorageDBWrapper<Storage: NodeStorageProtocol>: Database where Storage.Node.Key == Data, Storage.Node.Value == Data 
 ```
 
 ## Inheritance
@@ -13,7 +13,7 @@ public struct NodeStorageDBWrapper<Storage: NodeStorageProtocol>: Database where
 ### `init(_:)`
 
 ``` swift
-public init(_ storage: Storage)
+public init(_ storage: Storage) 
 ```
 
 ## Properties
@@ -21,7 +21,7 @@ public init(_ storage: Storage)
 ### `storage`
 
 ``` swift
-var storage: Storage
+public var storage: Storage
 ```
 
 ## Methods
@@ -29,71 +29,71 @@ var storage: Storage
 ### `has(key:)`
 
 ``` swift
-public func has(key: Data) throws -> Bool
+public func has(key: Data) throws -> Bool 
 ```
 
 ### `get(key:)`
 
 ``` swift
-public func get(key: Data) throws -> Data?
+public func get(key: Data) throws -> Data? 
 ```
 
 ### `set(key:value:)`
 
 ``` swift
-public func set(key: Data, value: Data) throws
+public func set(key: Data, value: Data) throws 
 ```
 
 ### `setSync(key:value:)`
 
 ``` swift
-public func setSync(key: Data, value: Data) throws
+public func setSync(key: Data, value: Data) throws 
 ```
 
 ### `delete(key:)`
 
 ``` swift
-public func delete(key: Data) throws
+public func delete(key: Data) throws 
 ```
 
 ### `deleteSync(key:)`
 
 ``` swift
-public func deleteSync(key: Data) throws
+public func deleteSync(key: Data) throws 
 ```
 
 ### `iterator(start:end:)`
 
 ``` swift
-public func iterator(start: Data, end: Data) throws -> Iterator
+public func iterator(start: Data, end: Data) throws -> Iterator 
 ```
 
 ### `reverseIterator(start:end:)`
 
 ``` swift
-public func reverseIterator(start: Data, end: Data) throws -> Iterator
+public func reverseIterator(start: Data, end: Data) throws -> Iterator 
 ```
 
 ### `close()`
 
 ``` swift
-public func close() throws
+public func close() throws 
 ```
 
 ### `makeBatch()`
 
 ``` swift
-public func makeBatch() -> Batch
+public func makeBatch() -> Batch 
 ```
 
 ### `print()`
 
 ``` swift
-public func print() throws
+public func print() throws 
 ```
 
 ### `stats()`
 
 ``` swift
-public func stats() -> [String : String]
+public func stats() -> [String : String] 
 ```

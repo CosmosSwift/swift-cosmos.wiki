@@ -1,7 +1,7 @@
 # AuthKeys
 
 ``` swift
-public enum AuthKeys
+public enum AuthKeys 
 ```
 
 ## Properties
@@ -9,29 +9,29 @@ public enum AuthKeys
 ### `moduleName`
 
 ``` swift
-let moduleName = "auth"
+public static let moduleName = "auth"
 ```
 
 ### `storeKey`
 
 ``` swift
-let storeKey = "acc"
+public static let storeKey = "acc"
 ```
 
 ### `feeCollectorName`
 
 ``` swift
-let feeCollectorName = "fee_collector"
+public static let feeCollectorName = "fee_collector"
 ```
 
 ### `querierRoute`
 
 ``` swift
-let querierRoute = storeKey
+public static let querierRoute = storeKey
 ```
 
 ### `defaultParamspace`
 
 ``` swift
-let defaultParamspace = moduleName
+public static let defaultParamspace = moduleName
 ```

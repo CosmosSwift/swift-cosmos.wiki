@@ -1,7 +1,7 @@
 # FileWriter
 
 ``` swift
-public class FileWriter: Writer
+public class FileWriter: Writer 
 ```
 
 ## Inheritance
@@ -13,7 +13,7 @@ public class FileWriter: Writer
 ### `init(path:)`
 
 ``` swift
-public init(path: String) throws
+public init(path: String) throws 
 ```
 
 ## Methods
@@ -21,5 +21,5 @@ public init(path: String) throws
 ### `write(data:)`
 
 ``` swift
-public func write(data: Data) throws
+public func write(data: Data) throws 
 ```

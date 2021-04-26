@@ -1,7 +1,7 @@
 # SendKeeper
 
 ``` swift
-public protocol SendKeeper: ViewKeeper
+public protocol SendKeeper: ViewKeeper 
 ```
 
 ## Inheritance
@@ -25,13 +25,15 @@ func sendCoins(request: Request, fromAddress: AccountAddress, toAddress: Account
 ### subtractCoins(request:​address:​amount:​)
 
 ``` swift
-@discardableResult func subtractCoins(request: Request, address: AccountAddress, amount: Coins) throws -> Coins
+@discardableResult
+    func subtractCoins(request: Request, address: AccountAddress, amount: Coins) throws -> Coins
 ```
 
 ### addCoins(request:​address:​amount:​)
 
 ``` swift
-@discardableResult func addCoins(request: Request, address: AccountAddress, amount: Coins) throws -> Coins
+@discardableResult
+    func addCoins(request: Request, address: AccountAddress, amount: Coins) throws -> Coins
 ```
 
 ### setCoins(request:​address:​amount:​)

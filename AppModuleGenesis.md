@@ -1,7 +1,7 @@
 # AppModuleGenesis
 
 ``` swift
-public protocol AppModuleGenesis: AppModuleBasic
+public protocol AppModuleGenesis: AppModuleBasic 
 ```
 
 ## Inheritance

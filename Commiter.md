@@ -1,7 +1,7 @@
 # Commiter
 
 ``` swift
-public protocol Commiter
+public protocol Commiter 
 ```
 
 ## Requirements
@@ -15,5 +15,5 @@ func commit() throws -> CommitID
 ### lastCommitID
 
 ``` swift
-var lastCommitID: CommitID?
+var lastCommitID: CommitID? 
 ```

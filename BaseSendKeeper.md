@@ -1,7 +1,7 @@
 # BaseSendKeeper
 
 ``` swift
-public class BaseSendKeeper: BaseViewKeeper
+public class BaseSendKeeper: BaseViewKeeper 
 ```
 
 ## Inheritance

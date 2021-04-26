@@ -1,5 +1,5 @@
 # SimulationManager
 
 ``` swift
-public struct SimulationManager
+public struct SimulationManager 
 ```

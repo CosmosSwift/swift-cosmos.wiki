@@ -1,7 +1,7 @@
 # ValidateGenesisCommand
 
 ``` swift
-public struct ValidateGenesisCommand: ParsableCommand
+public struct ValidateGenesisCommand: ParsableCommand 
 ```
 
 ## Inheritance
@@ -13,7 +13,7 @@ public struct ValidateGenesisCommand: ParsableCommand
 ### `init()`
 
 ``` swift
-public init()
+public init() 
 ```
 
 ## Properties
@@ -21,5 +21,5 @@ public init()
 ### `configuration`
 
 ``` swift
-var configuration
+public static var configuration 
 ```

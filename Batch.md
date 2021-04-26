@@ -1,7 +1,7 @@
 # Batch
 
 ``` swift
-public protocol Batch: SetDeleter
+public protocol Batch: SetDeleter 
 ```
 
 ## Inheritance

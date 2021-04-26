@@ -1,7 +1,7 @@
 # Rest
 
 ``` swift
-public enum Rest
+public enum Rest 
 ```
 
 ## Properties
@@ -9,11 +9,11 @@ public enum Rest
 ### `defaultPage`
 
 ``` swift
-let defaultPage = 1
+public static let defaultPage = 1
 ```
 
 ### `defaultLimit`
 
 ``` swift
-let defaultLimit = 30
+public static let defaultLimit = 30 
 ```

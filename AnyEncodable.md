@@ -1,7 +1,7 @@
 # AnyEncodable
 
 ``` swift
-public struct AnyEncodable: Encodable
+public struct AnyEncodable: Encodable 
 ```
 
 ## Inheritance
@@ -13,7 +13,7 @@ public struct AnyEncodable: Encodable
 ### `value`
 
 ``` swift
-let value: Encodable
+public let value: Encodable
 ```
 
 ## Methods
@@ -21,5 +21,5 @@ let value: Encodable
 ### `encode(to:)`
 
 ``` swift
-public func encode(to encoder: Encoder) throws
+public func encode(to encoder: Encoder) throws 
 ```

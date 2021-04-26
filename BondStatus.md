@@ -1,7 +1,7 @@
 # BondStatus
 
 ``` swift
-public enum BondStatus
+public enum BondStatus: Int, Codable 
 ```
 
 ## Inheritance
@@ -13,17 +13,17 @@ public enum BondStatus
 ### `unbonded`
 
 ``` swift
-case unbonded
+case unbonded = 0x00
 ```
 
 ### `unbonding`
 
 ``` swift
-case unbonding
+case unbonding = 0x01
 ```
 
 ### `bonded`
 
 ``` swift
-case bonded
+case bonded = 0x02
 ```

@@ -1,5 +1,5 @@
 # RandomNumber
 
 ``` swift
-public struct RandomNumber
+public struct RandomNumber 
 ```

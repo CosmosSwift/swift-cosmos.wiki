@@ -1,7 +1,7 @@
 # IAVLIterator
 
 ``` swift
-public struct IAVLIterator<Storage: NodeStorageProtocol>: Iterator where Storage.Key == Data, Storage.Value == Data
+public struct IAVLIterator<Storage: NodeStorageProtocol>: Iterator where Storage.Key == Data, Storage.Value == Data 
 ```
 
 ## Inheritance
@@ -13,7 +13,7 @@ public struct IAVLIterator<Storage: NodeStorageProtocol>: Iterator where Storage
 ### `init(_:_:_:_:)`
 
 ``` swift
-public init(_ tree: Storage, _ start: Data, _ end: Data, _ ascending: Bool)
+public init(_ tree: Storage, _ start: Data, _ end: Data, _ ascending: Bool) 
 ```
 
 ## Properties
@@ -21,31 +21,31 @@ public init(_ tree: Storage, _ start: Data, _ end: Data, _ ascending: Bool)
 ### `error`
 
 ``` swift
-var error: Swift.Error?
+public var error: Swift.Error? 
 ```
 
 ### `domain`
 
 ``` swift
-var domain: (start: Data, end: Data)
+public var domain: (start: Data, end: Data)
 ```
 
 ### `isValid`
 
 ``` swift
-var isValid: Bool = false
+public var isValid: Bool =  false
 ```
 
 ### `key`
 
 ``` swift
-var key: Data
+public var key: Data
 ```
 
 ### `value`
 
 ``` swift
-var value: Data
+public var value: Data
 ```
 
 ## Methods
@@ -53,11 +53,11 @@ var value: Data
 ### `next()`
 
 ``` swift
-public mutating func next()
+public mutating func next() 
 ```
 
 ### `close()`
 
 ``` swift
-public mutating func close()
+public mutating func close() 
 ```

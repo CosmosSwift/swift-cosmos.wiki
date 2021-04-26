@@ -1,7 +1,7 @@
 # IAVLIteratorError
 
 ``` swift
-public struct IAVLIteratorError: Swift.Error, CustomStringConvertible
+public struct IAVLIteratorError: Swift.Error, CustomStringConvertible 
 ```
 
 ## Inheritance
@@ -13,5 +13,5 @@ public struct IAVLIteratorError: Swift.Error, CustomStringConvertible
 ### `description`
 
 ``` swift
-var description: String
+public var description: String
 ```

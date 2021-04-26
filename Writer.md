@@ -1,7 +1,7 @@
 # Writer
 
 ``` swift
-public protocol Writer
+public protocol Writer 
 ```
 
 ## Requirements

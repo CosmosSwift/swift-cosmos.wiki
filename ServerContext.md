@@ -1,7 +1,7 @@
 # ServerContext
 
 ``` swift
-public class ServerContext
+public class ServerContext 
 ```
 
 ## Properties
@@ -9,31 +9,31 @@ public class ServerContext
 ### `configuration`
 
 ``` swift
-var configuration: Tendermint.Configuration = .default
+public static var configuration: Tendermint.Configuration = .default
 ```
 
 ### `logger`
 
 ``` swift
-var logger: Logger
+public static var logger: Logger 
 ```
 
 ### `codec`
 
 ``` swift
-var codec: Codec
+public static var codec: Codec 
 ```
 
 ### `defaultHome`
 
 ``` swift
-var defaultHome: String = ""
+public static var defaultHome: String = ""
 ```
 
 ### `commands`
 
 ``` swift
-let commands: [ParsableCommand.Type] = [
+public static let commands: [ParsableCommand.Type] = [
         StartCommand.self,
 //        UnsafeResetAllCommand.self,
 //        TenderminCommand.self,
@@ -45,13 +45,13 @@ let commands: [ParsableCommand.Type] = [
 ### `makeApp`
 
 ``` swift
-var makeApp: MakeApp
+public static var makeApp: MakeApp 
 ```
 
 ### `exportApp`
 
 ``` swift
-var exportApp: ExportApp
+public static var exportApp: ExportApp 
 ```
 
 ## Methods
@@ -59,11 +59,11 @@ var exportApp: ExportApp
 ### `makeDatabase(path:)`
 
 ``` swift
-public static func makeDatabase(path: String) throws -> Database
+public static func makeDatabase(path: String) throws -> Database 
 ```
 
 ### `makeTraceWriter(path:)`
 
 ``` swift
-public static func makeTraceWriter(path: String) throws -> Writer
+public static func makeTraceWriter(path: String) throws -> Writer 
 ```

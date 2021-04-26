@@ -1,7 +1,7 @@
 # ParameterSetPair
 
 ``` swift
-public struct ParameterSetPair
+public struct ParameterSetPair 
 ```
 
 ## Initializers
@@ -9,7 +9,11 @@ public struct ParameterSetPair
 ### `init(key:value:validatorFunction:)`
 
 ``` swift
-public init<T: Encodable>(key: Data, value: T, validatorFunction: @escaping ValueValidatorFunction)
+public init<T: Encodable>(
+        key: Data,
+        value: T,
+        validatorFunction: @escaping ValueValidatorFunction
+    ) 
 ```
 
 ## Properties
@@ -17,17 +21,17 @@ public init<T: Encodable>(key: Data, value: T, validatorFunction: @escaping Valu
 ### `key`
 
 ``` swift
-let key: Data
+public let key: Data
 ```
 
 ### `value`
 
 ``` swift
-let value: AnyEncodable
+public let value: AnyEncodable
 ```
 
 ### `validatorFunction`
 
 ``` swift
-let validatorFunction: ValueValidatorFunction
+public let validatorFunction: ValueValidatorFunction
 ```

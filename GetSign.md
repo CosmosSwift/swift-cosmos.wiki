@@ -1,7 +1,7 @@
 # GetSign
 
 ``` swift
-public struct GetSign: ParsableCommand
+public struct GetSign: ParsableCommand 
 ```
 
 ## Inheritance
@@ -13,7 +13,7 @@ public struct GetSign: ParsableCommand
 ### `init()`
 
 ``` swift
-public init()
+public init() 
 ```
 
 ## Properties
@@ -21,7 +21,7 @@ public init()
 ### `configuration`
 
 ``` swift
-let configuration
+public static let configuration 
 ```
 
 ## Methods
@@ -29,5 +29,5 @@ let configuration
 ### `run()`
 
 ``` swift
-public mutating func run() throws
+public mutating func run() throws 
 ```

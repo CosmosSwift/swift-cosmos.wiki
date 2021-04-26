@@ -1,7 +1,7 @@
 # StakingKeys
 
 ``` swift
-public enum StakingKeys
+public enum StakingKeys 
 ```
 
 ## Properties
@@ -9,47 +9,47 @@ public enum StakingKeys
 ### `defaultParamspace`
 
 ``` swift
-let defaultParamspace = moduleName
+public static let defaultParamspace = moduleName
 ```
 
 ### `notBondedPoolName`
 
 ``` swift
-let notBondedPoolName = "not_bonded_tokens_pool"
+public static let notBondedPoolName = "not_bonded_tokens_pool"
 ```
 
 ### `bondedPoolName`
 
 ``` swift
-let bondedPoolName = "bonded_tokens_pool"
+public static let bondedPoolName = "bonded_tokens_pool"
 ```
 
 ### `moduleName`
 
 ``` swift
-let moduleName = "staking"
+public static let moduleName = "staking"
 ```
 
 ### `storeKey`
 
 ``` swift
-let storeKey = moduleName
+public static let storeKey = moduleName
 ```
 
 ### `transientStoreKey`
 
 ``` swift
-let transientStoreKey = "transient_" + moduleName
+public static let transientStoreKey = "transient_" + moduleName
 ```
 
 ### `querierRoute`
 
 ``` swift
-let querierRoute = moduleName
+public static let querierRoute = moduleName
 ```
 
 ### `routerKey`
 
 ``` swift
-let routerKey = moduleName
+public static let routerKey = moduleName
 ```

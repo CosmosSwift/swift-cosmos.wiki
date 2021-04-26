@@ -1,7 +1,7 @@
 # GenUtilAppModule
 
 ``` swift
-public final class GenUtilAppModule: GenUtilAppModuleBasic, AppModule
+public final class GenUtilAppModule: GenUtilAppModuleBasic, AppModule 
 ```
 
 ## Inheritance
@@ -13,7 +13,11 @@ public final class GenUtilAppModule: GenUtilAppModuleBasic, AppModule
 ### `init(accountKeeper:stakingKeeper:)`
 
 ``` swift
-public init(accountKeeper: AccountKeeper, stakingKeeper: StakingKeeper)
+public init(
+        accountKeeper: AccountKeeper,
+        stakingKeeper: StakingKeeper
+//        deliverTx: @escaping DeliverTxFunction
+    ) 
 ```
 
 ## Methods
@@ -21,11 +25,11 @@ public init(accountKeeper: AccountKeeper, stakingKeeper: StakingKeeper)
 ### `initGenesis(request:json:)`
 
 ``` swift
-public func initGenesis(request: Request, json: JSON) -> [ValidatorUpdate]
+public func initGenesis(request: Request, json: JSON) -> [ValidatorUpdate] 
 ```
 
 ### `exportGenesis(request:)`
 
 ``` swift
-public func exportGenesis(request: Request) -> JSON
+public func exportGenesis(request: Request) -> JSON 
 ```

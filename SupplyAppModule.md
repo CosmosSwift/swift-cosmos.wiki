@@ -1,7 +1,7 @@
 # SupplyAppModule
 
 ``` swift
-public final class SupplyAppModule: SupplyAppModuleBasic, AppModule
+public final class SupplyAppModule: SupplyAppModuleBasic, AppModule 
 ```
 
 ## Inheritance
@@ -13,7 +13,10 @@ public final class SupplyAppModule: SupplyAppModuleBasic, AppModule
 ### `init(keeper:accountKeeper:)`
 
 ``` swift
-public init(keeper: SupplyKeeper, accountKeeper: AccountKeeper)
+public init(
+        keeper: SupplyKeeper,
+        accountKeeper: AccountKeeper
+    ) 
 ```
 
 ## Properties
@@ -21,13 +24,13 @@ public init(keeper: SupplyKeeper, accountKeeper: AccountKeeper)
 ### `route`
 
 ``` swift
-var route: String
+public var route: String 
 ```
 
 ### `querierRoute`
 
 ``` swift
-var querierRoute: String
+public var querierRoute: String 
 ```
 
 ## Methods
@@ -35,41 +38,41 @@ var querierRoute: String
 ### `registerInvariants(in:)`
 
 ``` swift
-public func registerInvariants(in invariantRegistry: InvariantRegistry)
+public func registerInvariants(in invariantRegistry: InvariantRegistry) 
 ```
 
 ### `makeHandler()`
 
 ``` swift
-public func makeHandler() -> Handler?
+public func makeHandler() -> Handler? 
 ```
 
 ### `makeQuerier()`
 
 ``` swift
-public func makeQuerier() -> Querier?
+public func makeQuerier() -> Querier? 
 ```
 
 ### `beginBlock(request:beginBlockRequest:)`
 
 ``` swift
-public func beginBlock(request: Request, beginBlockRequest: RequestBeginBlock)
+public func beginBlock(request: Request, beginBlockRequest: RequestBeginBlock) 
 ```
 
 ### `endBlock(request:endBlockRequest:)`
 
 ``` swift
-public func endBlock(request: Request, endBlockRequest: RequestEndBlock) -> [ValidatorUpdate]
+public func endBlock(request: Request, endBlockRequest: RequestEndBlock) -> [ValidatorUpdate] 
 ```
 
 ### `initGenesis(request:json:)`
 
 ``` swift
-public func initGenesis(request: Request, json: JSON) -> [ValidatorUpdate]
+public func initGenesis(request: Request, json: JSON) -> [ValidatorUpdate] 
 ```
 
 ### `exportGenesis(request:)`
 
 ``` swift
-public func exportGenesis(request: Request) -> JSON
+public func exportGenesis(request: Request) -> JSON 
 ```

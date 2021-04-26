@@ -1,7 +1,7 @@
 # AttributeKey
 
 ``` swift
-public enum AttributeKey
+public enum AttributeKey 
 ```
 
 ## Properties
@@ -9,23 +9,23 @@ public enum AttributeKey
 ### `action`
 
 ``` swift
-let action = "action"
+public static let action = "action"
 ```
 
 ### `module`
 
 ``` swift
-let module = "module"
+public static let module = "module"
 ```
 
 ### `sender`
 
 ``` swift
-let sender = "sender"
+public static let sender = "sender"
 ```
 
 ### `amount`
 
 ``` swift
-let amount = "amount"
+public static let amount = "amount"
 ```

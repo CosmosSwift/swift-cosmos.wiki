@@ -1,7 +1,7 @@
 # KeyInfo
 
 ``` swift
-public protocol KeyInfo: ProtocolCodable
+public protocol KeyInfo: ProtocolCodable 
 ```
 
 ## Inheritance
@@ -13,25 +13,25 @@ public protocol KeyInfo: ProtocolCodable
 ### type
 
 ``` swift
-var type: KeyType
+var type: KeyType 
 ```
 
 ### name
 
 ``` swift
-var name: String
+var name: String 
 ```
 
 ### publicKey
 
 ``` swift
-var publicKey: PublicKeyProtocol
+var publicKey: PublicKeyProtocol 
 ```
 
 ### address
 
 ``` swift
-var address: AccountAddress
+var address: AccountAddress 
 ```
 
 ### path()
@@ -43,5 +43,5 @@ func path() throws -> BIP44Params
 ### algorithm
 
 ``` swift
-var algorithm: SigningAlgorithm
+var algorithm: SigningAlgorithm 
 ```

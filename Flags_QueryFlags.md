@@ -1,7 +1,7 @@
 # Flags.QueryFlags
 
 ``` swift
-public struct QueryFlags: ParsableArguments
+public struct QueryFlags: ParsableArguments 
 ```
 
 ## Inheritance
@@ -13,7 +13,7 @@ public struct QueryFlags: ParsableArguments
 ### `init()`
 
 ``` swift
-public init()
+public init() 
 ```
 
 ## Properties
@@ -21,23 +21,27 @@ public init()
 ### `node`
 
 ``` swift
-var node: NodeURL = .init()!
+@Option(help: "<host>:<port> to Tendermint RPC interface for this chain")
+        public var node: NodeURL = .init()!
 ```
 
 ### `height`
 
 ``` swift
-var height: Int = 0
+@Option(help: "Use a specific height to query state at (this can error if the node is pruning state)")
+        public var height: Int = 0
 ```
 
 ### `output`
 
 ``` swift
-var output: OutputFormat = .text
+@Option(name: .shortAndLong, help: "Output format (text|json)")
+        public var output: OutputFormat = .text
 ```
 
 ### `chainId`
 
 ``` swift
-var chainId: String
+@Option(help: "The network chain ID")
+        public var chainId: String
 ```

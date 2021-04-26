@@ -1,7 +1,7 @@
 # BasicGasMeter
 
 ``` swift
-public struct BasicGasMeter: GasMeter
+public struct BasicGasMeter: GasMeter 
 ```
 
 ## Inheritance
@@ -13,7 +13,7 @@ public struct BasicGasMeter: GasMeter
 ### `init(limit:)`
 
 ``` swift
-public init(limit: Gas)
+public init(limit: Gas) 
 ```
 
 ## Properties
@@ -21,31 +21,31 @@ public init(limit: Gas)
 ### `limit`
 
 ``` swift
-let limit: Gas
+public let limit: Gas
 ```
 
 ### `gasConsumed`
 
 ``` swift
-var gasConsumed: Gas
+public var gasConsumed: Gas
 ```
 
 ### `gasConsumedToLimit`
 
 ``` swift
-var gasConsumedToLimit: Gas
+public var gasConsumedToLimit: Gas 
 ```
 
 ### `isPastLimit`
 
 ``` swift
-var isPastLimit: Bool
+public var isPastLimit: Bool 
 ```
 
 ### `isOutOfGas`
 
 ``` swift
-var isOutOfGas: Bool
+public var isOutOfGas: Bool 
 ```
 
 ## Methods
@@ -53,5 +53,5 @@ var isOutOfGas: Bool
 ### `consumeGas(amount:descriptor:)`
 
 ``` swift
-public mutating func consumeGas(amount: Gas, descriptor: String) throws
+public mutating func consumeGas(amount: Gas, descriptor: String) throws 
 ```

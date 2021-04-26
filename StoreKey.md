@@ -1,7 +1,7 @@
 # StoreKey
 
 ``` swift
-public class StoreKey: Hashable, CustomStringConvertible
+public class StoreKey: Hashable, CustomStringConvertible 
 ```
 
 ## Inheritance
@@ -13,13 +13,13 @@ public class StoreKey: Hashable, CustomStringConvertible
 ### `name`
 
 ``` swift
-let name: String
+public let name: String
 ```
 
 ### `description`
 
 ``` swift
-var description: String
+public var description: String 
 ```
 
 ## Methods
@@ -27,11 +27,13 @@ var description: String
 ### `hash(into:)`
 
 ``` swift
-public func hash(into hasher: inout Hasher)
+public func hash(into hasher: inout Hasher) 
 ```
 
-### `==(lhs:rhs:)`
+## Operators
+
+### `==`
 
 ``` swift
-public static func ==(lhs: StoreKey, rhs: StoreKey) -> Bool
+public static func == (lhs: StoreKey, rhs: StoreKey) -> Bool 
 ```

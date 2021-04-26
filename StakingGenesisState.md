@@ -1,7 +1,7 @@
 # StakingGenesisState
 
 ``` swift
-public struct StakingGenesisState: Codable, AppState
+public struct StakingGenesisState: Codable, AppState 
 ```
 
 ## Inheritance
@@ -13,7 +13,7 @@ public struct StakingGenesisState: Codable, AppState
 ### `init(default:)`
 
 ``` swift
-public init(default: Void)
+public init(default:Void) 
 ```
 
 ## Properties
@@ -21,5 +21,5 @@ public init(default: Void)
 ### `metatype`
 
 ``` swift
-var metatype: String
+static public var metatype: String 
 ```

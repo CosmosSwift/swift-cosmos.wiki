@@ -1,7 +1,7 @@
 # DecimalCoin
 
 ``` swift
-public struct DecimalCoin: Codable
+public struct DecimalCoin: Codable 
 ```
 
 ## Inheritance
@@ -13,13 +13,13 @@ public struct DecimalCoin: Codable
 ### `init?(argument:)`
 
 ``` swift
-public init?(argument: String)
+public init?(argument: String) 
 ```
 
 ### `init?(string:)`
 
 ``` swift
-public init?(string: String)
+public init?(string: String) 
 ```
 
 ## Properties
@@ -27,11 +27,11 @@ public init?(string: String)
 ### `denomination`
 
 ``` swift
-let denomination: String
+public let denomination: String
 ```
 
 ### `amount`
 
 ``` swift
-let amount: Decimal
+public let amount: Decimal
 ```

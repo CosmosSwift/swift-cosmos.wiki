@@ -1,7 +1,7 @@
 # Transaction
 
 ``` swift
-public protocol Transaction: ProtocolCodable
+public protocol Transaction: ProtocolCodable 
 ```
 
 ## Inheritance
@@ -10,16 +10,22 @@ public protocol Transaction: ProtocolCodable
 
 ## Requirements
 
+### init(messages:​fee:​signatures:​memo:​)
+
+``` swift
+init(messages: [Message], fee: StandardFee, signatures: [StandardSignature], memo: String)
+```
+
 ### encoded
 
 ``` swift
-var encoded: Data?
+var encoded: Data? 
 ```
 
 ### messages
 
 ``` swift
-var messages: [Message]
+var messages: [Message] 
 ```
 
 ### validateBasic()

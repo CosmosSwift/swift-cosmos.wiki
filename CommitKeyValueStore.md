@@ -1,7 +1,7 @@
 # CommitKeyValueStore
 
 ``` swift
-public protocol CommitKeyValueStore: CommitStore, KeyValueStore
+public protocol CommitKeyValueStore: CommitStore, KeyValueStore 
 ```
 
 ## Inheritance

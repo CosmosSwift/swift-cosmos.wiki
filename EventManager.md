@@ -1,7 +1,7 @@
 # EventManager
 
 ``` swift
-public final class EventManager
+public final class EventManager 
 ```
 
 ## Initializers
@@ -9,7 +9,7 @@ public final class EventManager
 ### `init()`
 
 ``` swift
-public init()
+public init() 
 ```
 
 ## Properties
@@ -17,7 +17,7 @@ public init()
 ### `events`
 
 ``` swift
-var events: Events
+public var events: Events
 ```
 
 ## Methods
@@ -25,11 +25,11 @@ var events: Events
 ### `emit(event:)`
 
 ``` swift
-public func emit(event: Event)
+public func emit(event: Event) 
 ```
 
 ### `emit(events:)`
 
 ``` swift
-public func emit(events: Events)
+public func emit(events: Events) 
 ```

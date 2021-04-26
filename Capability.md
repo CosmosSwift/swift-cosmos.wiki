@@ -1,7 +1,7 @@
 # Capability
 
 ``` swift
-public class Capability: Codable
+public class Capability: Codable 
 ```
 
 ## Inheritance
@@ -13,5 +13,5 @@ public class Capability: Codable
 ### `description`
 
 ``` swift
-var description: String
+public var description: String 
 ```

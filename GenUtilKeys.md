@@ -1,7 +1,7 @@
 # GenUtilKeys
 
 ``` swift
-public enum GenUtilKeys
+public enum GenUtilKeys 
 ```
 
 ## Properties
@@ -9,5 +9,5 @@ public enum GenUtilKeys
 ### `moduleName`
 
 ``` swift
-let moduleName = "genutil"
+public static let moduleName = "genutil"
 ```

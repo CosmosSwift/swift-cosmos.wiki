@@ -1,7 +1,7 @@
 # Account
 
 ``` swift
-public struct Account: Codable
+public struct Account: Codable 
 ```
 
 ## Inheritance
@@ -13,7 +13,7 @@ public struct Account: Codable
 ### `init(from:)`
 
 ``` swift
-public init(from decoder: Decoder) throws
+public init(from decoder: Decoder) throws 
 ```
 
 ## Methods
@@ -21,5 +21,5 @@ public init(from decoder: Decoder) throws
 ### `encode(to:)`
 
 ``` swift
-public func encode(to encoder: Encoder) throws
+public func encode(to encoder: Encoder) throws 
 ```

@@ -1,7 +1,7 @@
 # MultiStorePersistentCache
 
 ``` swift
-public protocol MultiStorePersistentCache
+public protocol MultiStorePersistentCache 
 ```
 
 ## Requirements

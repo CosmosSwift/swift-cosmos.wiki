@@ -1,7 +1,7 @@
 # TransactionResponse
 
 ``` swift
-public struct TransactionResponse: Codable
+public struct TransactionResponse : Codable  
 ```
 
 ## Inheritance
@@ -13,13 +13,13 @@ public struct TransactionResponse: Codable
 ### `init(_:_:_:)`
 
 ``` swift
-public init(_ result: Tendermint.TransactionResponse, _ transaction: TransactionBytes, _ timestamp: Date)
+public init(_ result: Tendermint.TransactionResponse, _ transaction: TransactionBytes, _ timestamp: Date) 
 ```
 
 ### `init(from:)`
 
 ``` swift
-public init(from decoder: Decoder) throws
+public init(from decoder: Decoder) throws 
 ```
 
 ## Methods
@@ -27,5 +27,5 @@ public init(from decoder: Decoder) throws
 ### `encode(to:)`
 
 ``` swift
-public func encode(to encoder: Encoder) throws
+public func encode(to encoder: Encoder) throws 
 ```

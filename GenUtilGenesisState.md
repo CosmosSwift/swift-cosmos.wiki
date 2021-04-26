@@ -1,7 +1,7 @@
 # GenUtilGenesisState
 
 ``` swift
-public struct GenUtilGenesisState: Codable, AppState
+public struct GenUtilGenesisState: Codable, AppState 
 ```
 
 ## Inheritance
@@ -13,7 +13,7 @@ public struct GenUtilGenesisState: Codable, AppState
 ### `init(default:)`
 
 ``` swift
-public init(default: Void)
+public init(default:Void) 
 ```
 
 ## Properties
@@ -21,11 +21,11 @@ public init(default: Void)
 ### `metatype`
 
 ``` swift
-var metatype: String
+static public var metatype: String 
 ```
 
 ### `genesisTransactions`
 
 ``` swift
-let genesisTransactions: [JSON]
+public let genesisTransactions: [JSON]
 ```

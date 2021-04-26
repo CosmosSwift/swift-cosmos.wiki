@@ -1,7 +1,7 @@
 # ValidatorAddress
 
 ``` swift
-public struct ValidatorAddress: Address
+public struct ValidatorAddress: Address 
 ```
 
 ## Inheritance
@@ -13,25 +13,25 @@ public struct ValidatorAddress: Address
 ### `init(data:)`
 
 ``` swift
-public init(data: Data = Data())
+public init(data: Data = Data()) 
 ```
 
 ### `init(from:)`
 
 ``` swift
-public init(from decoder: Decoder) throws
+public init(from decoder: Decoder) throws 
 ```
 
 ### `init(hexEncoded:)`
 
 ``` swift
-public init(hexEncoded: String) throws
+public init(hexEncoded: String) throws 
 ```
 
 ### `init(bech32Encoded:)`
 
 ``` swift
-public init(bech32Encoded: String) throws
+public init(bech32Encoded: String) throws 
 ```
 
 ## Properties
@@ -39,19 +39,19 @@ public init(bech32Encoded: String) throws
 ### `data`
 
 ``` swift
-let data: Data
+public let data: Data
 ```
 
 ### `isEmpty`
 
 ``` swift
-var isEmpty: Bool
+public var isEmpty: Bool 
 ```
 
 ### `description`
 
 ``` swift
-var description: String
+public var description: String 
 ```
 
 ## Methods
@@ -59,23 +59,23 @@ var description: String
 ### `encode(to:)`
 
 ``` swift
-public func encode(to encoder: Encoder) throws
+public func encode(to encoder: Encoder) throws 
 ```
 
 ### `equals(_:)`
 
 ``` swift
-public func equals(_ other: Address) -> Bool
+public func equals(_ other: Address) -> Bool 
 ```
 
 ### `marshal()`
 
 ``` swift
-public func marshal() throws -> Data
+public func marshal() throws -> Data 
 ```
 
 ### `marshalJSON()`
 
 ``` swift
-public func marshalJSON() throws -> Data
+public func marshalJSON() throws -> Data 
 ```

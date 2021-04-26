@@ -1,7 +1,7 @@
 # InitCommand
 
 ``` swift
-public struct InitCommand: ParsableCommand
+public struct InitCommand: ParsableCommand 
 ```
 
 ## Inheritance
@@ -13,7 +13,7 @@ public struct InitCommand: ParsableCommand
 ### `init()`
 
 ``` swift
-public init()
+public init() 
 ```
 
 ## Properties
@@ -21,25 +21,25 @@ public init()
 ### `defaultHome`
 
 ``` swift
-var defaultHome: String!
+public static var defaultHome: String!
 ```
 
 ### `codec`
 
 ``` swift
-var codec: Codec!
+public static var codec: Codec!
 ```
 
 ### `moduleBasicManager`
 
 ``` swift
-var moduleBasicManager: BasicManager!
+public static var moduleBasicManager: BasicManager!
 ```
 
 ### `configuration`
 
 ``` swift
-var configuration
+public static var configuration 
 ```
 
 ## Methods
@@ -47,5 +47,5 @@ var configuration
 ### `run()`
 
 ``` swift
-public func run() throws
+public func run() throws 
 ```

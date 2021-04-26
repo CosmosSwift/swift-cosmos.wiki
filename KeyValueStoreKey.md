@@ -1,7 +1,7 @@
 # KeyValueStoreKey
 
 ``` swift
-public final class KeyValueStoreKey: StoreKey
+public final class KeyValueStoreKey: StoreKey 
 ```
 
 ## Inheritance
@@ -13,5 +13,5 @@ public final class KeyValueStoreKey: StoreKey
 ### `description`
 
 ``` swift
-var description: String
+public override var description: String 
 ```

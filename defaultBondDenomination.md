@@ -1,5 +1,5 @@
 # defaultBondDenomination
 
 ``` swift
-let defaultBondDenomination = "stake"
+public let defaultBondDenomination = "stake"
 ```

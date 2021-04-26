@@ -1,7 +1,7 @@
 # StandardFee
 
 ``` swift
-public struct StandardFee
+public struct StandardFee 
 ```
 
 ## Initializers
@@ -9,7 +9,7 @@ public struct StandardFee
 ### `init(amount:gas:)`
 
 ``` swift
-public init(amount: Coins, gas: UInt64)
+public init(amount: Coins, gas: UInt64) 
 ```
 
 ## Properties
@@ -17,11 +17,11 @@ public init(amount: Coins, gas: UInt64)
 ### `amount`
 
 ``` swift
-let amount: Coins
+public let amount: Coins
 ```
 
 ### `gas`
 
 ``` swift
-let gas: UInt64
+public let gas: UInt64
 ```

@@ -1,7 +1,7 @@
 # StakingAppModule
 
 ``` swift
-public final class StakingAppModule: StakingAppModuleBasic, AppModule
+public final class StakingAppModule: StakingAppModuleBasic, AppModule 
 ```
 
 ## Inheritance
@@ -13,7 +13,11 @@ public final class StakingAppModule: StakingAppModuleBasic, AppModule
 ### `init(keeper:accountKeeper:supplyKeeper:)`
 
 ``` swift
-public init(keeper: StakingKeeper, accountKeeper: AccountKeeper, supplyKeeper: SupplyKeeper)
+public init(
+        keeper: StakingKeeper,
+        accountKeeper: AccountKeeper,
+        supplyKeeper: SupplyKeeper
+    ) 
 ```
 
 ## Properties
@@ -21,13 +25,13 @@ public init(keeper: StakingKeeper, accountKeeper: AccountKeeper, supplyKeeper: S
 ### `route`
 
 ``` swift
-var route: String
+public var route: String 
 ```
 
 ### `querierRoute`
 
 ``` swift
-var querierRoute: String
+public var querierRoute: String 
 ```
 
 ## Methods
@@ -35,31 +39,31 @@ var querierRoute: String
 ### `registerInvariants(in:)`
 
 ``` swift
-public func registerInvariants(in invariantRegistry: InvariantRegistry)
+public func registerInvariants(in invariantRegistry: InvariantRegistry) 
 ```
 
 ### `makeHandler()`
 
 ``` swift
-public func makeHandler() -> Handler?
+public func makeHandler() -> Handler? 
 ```
 
 ### `makeQuerier()`
 
 ``` swift
-public func makeQuerier() -> Querier?
+public func makeQuerier() -> Querier? 
 ```
 
 ### `beginBlock(request:beginBlockRequest:)`
 
 ``` swift
-public func beginBlock(request: Request, beginBlockRequest: RequestBeginBlock)
+public func beginBlock(request: Request, beginBlockRequest: RequestBeginBlock) 
 ```
 
 ### `endBlock(request:endBlockRequest:)`
 
 ``` swift
-public func endBlock(request: Request, endBlockRequest: RequestEndBlock) -> [ValidatorUpdate]
+public func endBlock(request: Request, endBlockRequest: RequestEndBlock) -> [ValidatorUpdate] 
 ```
 
 ### `initGenesis(request:json:)`
@@ -71,11 +75,11 @@ data. Finally, it updates the bonded validators.
 Returns final validator set after applying all declaration and delegations
 
 ``` swift
-public func initGenesis(request: Request, json: JSON) -> [ValidatorUpdate]
+public func initGenesis(request: Request, json: JSON) -> [ValidatorUpdate] 
 ```
 
 ### `exportGenesis(request:)`
 
 ``` swift
-public func exportGenesis(request: Request) -> JSON
+public func exportGenesis(request: Request) -> JSON 
 ```

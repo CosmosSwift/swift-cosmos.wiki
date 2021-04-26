@@ -1,7 +1,7 @@
 # Flags.TransactionFlags.SignMode
 
 ``` swift
-public enum SignMode
+public enum SignMode: String, ExpressibleByArgument 
 ```
 
 ## Inheritance

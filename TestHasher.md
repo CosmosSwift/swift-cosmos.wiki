@@ -1,7 +1,7 @@
 # TestHasher
 
 ``` swift
-public struct TestHasher: HasherProtocol
+public struct TestHasher: HasherProtocol 
 ```
 
 ## Inheritance
@@ -27,7 +27,7 @@ public typealias Hash = Foundation.Data
 ### `init?(bytes:)`
 
 ``` swift
-public init?<Data>(bytes: Data) where Data: DataProtocol
+public init?<Data>(bytes: Data) where Data: DataProtocol 
 ```
 
 ## Properties
@@ -35,7 +35,7 @@ public init?<Data>(bytes: Data) where Data: DataProtocol
 ### `hash`
 
 ``` swift
-var hash: Hash
+public var hash: Hash 
 ```
 
 ## Methods
@@ -43,5 +43,5 @@ var hash: Hash
 ### `hash(_:)`
 
 ``` swift
-public static func hash<DataType>(_ value: DataType) -> Hash where DataType: DataProtocol
+public static func hash<DataType>(_ value: DataType) -> Hash where DataType: DataProtocol 
 ```

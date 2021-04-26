@@ -1,7 +1,7 @@
 # StandardSignatureDoc
 
 ``` swift
-public struct StandardSignatureDoc
+public struct StandardSignatureDoc 
 ```
 
 ## Initializers
@@ -9,5 +9,5 @@ public struct StandardSignatureDoc
 ### `init(accountNumber:chainID:fee:memo:messages:sequence:)`
 
 ``` swift
-public init(accountNumber: UInt64, chainID: String, fee: StandardFee, memo: String, messages: [Data], sequence: UInt64)
+public init(accountNumber: UInt64, chainID: String, fee: StandardFee, memo: String, messages: [Data], sequence: UInt64) 
 ```

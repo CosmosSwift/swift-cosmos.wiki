@@ -1,7 +1,7 @@
 # ServerOptions
 
 ``` swift
-public struct ServerOptions: ParsableArguments
+public struct ServerOptions: ParsableArguments 
 ```
 
 ## Inheritance
@@ -13,7 +13,7 @@ public struct ServerOptions: ParsableArguments
 ### `init()`
 
 ``` swift
-public init()
+public init() 
 ```
 
 ## Properties
@@ -21,11 +21,13 @@ public init()
 ### `invariantCheckPeriod`
 
 ``` swift
-var invariantCheckPeriod: UInt = 0
+@Option(name: .customLong("inv-check-period"), help: "Assert registered invariants every N blocks")
+    public var invariantCheckPeriod: UInt = 0
 ```
 
 ### `home`
 
 ``` swift
-var home: String?
+@Option(name: .long, help: "directory for config and data")
+    public var home: String?
 ```
