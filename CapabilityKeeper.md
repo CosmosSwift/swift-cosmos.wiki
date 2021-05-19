@@ -1,5 +1,13 @@
 # CapabilityKeeper
 
 ``` swift
-public struct CapabilityKeeper 
+public final class CapabilityKeeper 
+```
+
+## Methods
+
+### `scope(to:)`
+
+``` swift
+public func scope(to moduleName: String) -> ScopedCapabilityKeeper 
 ```

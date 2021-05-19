@@ -29,3 +29,9 @@ case iavlTree
 ``` swift
 case transient
 ```
+
+### `inMemory`
+
+``` swift
+case inMemory
+```

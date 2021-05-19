@@ -54,6 +54,12 @@ public static let outOfGas
 public static let invalidRequest 
 ```
 
+### `invalidVersion`
+
+``` swift
+public static let invalidVersion 
+```
+
 ### `invalidTransaction`
 
 ``` swift
